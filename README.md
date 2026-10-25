@@ -179,14 +179,15 @@ the sibling releases. 88 titles are cross-linked this way.
 > Edit `app_template.html`, not `index.html` — the latter is regenerated on
 > every build and your changes would be overwritten.
 
-### Genres and blurbs (optional, partial)
+### Genres and blurbs
 
-422 of the 577 Steam-matched titles also carry genre tags, a short description,
-and full-size 460×215 header art, from `steam_details.py`. That endpoint is
-rate-limited (~0.7s per app), so the cache is **incomplete by design** — it
-stopped partway. Cards without it simply omit those fields.
+1,128 of the 1,136 Steam-matched titles carry genre tags, a short description,
+full-size 460×215 header art and Steam's own release date (used to spot ports),
+from `steam_details.py`. That endpoint is rate-limited (~1s per app), so a
+pass over a new year takes several minutes. Cards without details simply omit
+those fields.
 
-To finish the remaining ~140 (takes a few minutes, resumable, safe to interrupt):
+To fetch details for newly matched titles (resumable, safe to interrupt):
 
 ```bash
 python steam_details.py
