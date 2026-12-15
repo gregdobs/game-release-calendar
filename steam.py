@@ -21,7 +21,8 @@ BAD = re.compile(r'\b(soundtrack|ost|dlc|deluxe kit|season pass|bundle|demo|beta
                  r'upgrade|pack|artbook|art book|expansion|costume|skin|pre-?order)\b', re.I)
 
 def fetch(name):
-    if name in cache:
+    # Misses (None) are retried: upcoming games often get a Steam page late.
+    if cache.get(name):
         return cache[name]
     url = ('https://store.steampowered.com/api/storesearch/?term='
            + urllib.parse.quote(name) + '&l=en&cc=US')

@@ -10,15 +10,6 @@
    "gi": "https://gameinformer.com/product/wuthering-waves"
   },
   {
-   "name": "Aloft",
-   "date": "2025-01-05",
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": true,
-   "gi": "https://gameinformer.com/product/aloft-early-access"
-  },
-  {
    "name": "Ys: The Oath in Felghana",
    "date": "2025-01-07",
    "platforms": [
@@ -697,6 +688,15 @@
    "gi": "https://gameinformer.com/product/spectre-divide"
   },
   {
+   "name": "R.E.P.O.",
+   "date": "2025-02-26",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": true,
+   "gi": "https://gameinformer.com/product/repo-early-access"
+  },
+  {
    "name": "Glover",
    "date": "2025-02-27",
    "platforms": [
@@ -1039,15 +1039,6 @@
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/look-outside"
-  },
-  {
-   "name": "Wreckfest 2",
-   "date": "2025-03-21",
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": true,
-   "gi": "https://gameinformer.com/product/wreckfest-2-early-access"
   },
   {
    "name": "Breakout Beyond",
@@ -6144,6 +6135,15 @@
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/sonic-rumble"
+  },
+  {
+   "name": "The Falconeer: Revolution Remaster",
+   "date": "2025-11-05",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/the-falconeer-revolution-remaster"
   },
   {
    "name": "Egging On",

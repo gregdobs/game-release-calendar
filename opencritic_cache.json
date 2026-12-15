@@ -528,5 +528,255 @@
   "tier": "Mighty",
   "reviews": 153,
   "pct": 92
+ },
+ "Hollow Knight: Silksong": {
+  "id": 7425,
+  "ocName": "Hollow Knight: Silksong",
+  "url": "https://opencritic.com/game/7425/hollow-knight-silksong",
+  "checked": "2026-12-15",
+  "score": 91.1,
+  "tier": "Mighty",
+  "reviews": 128,
+  "pct": 96
+ },
+ "Hades II": {
+  "id": 16683,
+  "ocName": "Hades II",
+  "url": "https://opencritic.com/game/16683/hades-ii",
+  "checked": "2026-12-15",
+  "score": 94.2,
+  "tier": "Mighty",
+  "reviews": 148,
+  "pct": 99
+ },
+ "Grand Theft Auto VI": {
+  "id": 15398,
+  "ocName": "Grand Theft Auto VI",
+  "url": "https://opencritic.com/game/15398/grand-theft-auto-vi",
+  "checked": "2026-12-15",
+  "score": 98.2,
+  "tier": "Mighty",
+  "reviews": 165,
+  "pct": 100
+ },
+ "Elden Ring Nightreign": {
+  "id": 18502,
+  "ocName": "Elden Ring: Nightreign",
+  "url": "https://opencritic.com/game/18502/elden-ring-nightreign",
+  "checked": "2026-12-15",
+  "score": 79.8,
+  "tier": "Strong",
+  "reviews": 184,
+  "pct": 76
+ },
+ "Pok\u00e9mon Legends: Z-A": {
+  "id": 18645,
+  "ocName": "Pokemon Legends: Z-A",
+  "url": "https://opencritic.com/game/18645/pokemon-legends-z-a",
+  "checked": "2026-12-15",
+  "score": 78.7,
+  "tier": "Strong",
+  "reviews": 137,
+  "pct": 66
+ },
+ "Mario Kart World": {
+  "id": 18333,
+  "ocName": "Mario Kart World",
+  "url": "https://opencritic.com/game/18333/mario-kart-world",
+  "checked": "2026-12-15",
+  "score": 86.7,
+  "tier": "Mighty",
+  "reviews": 152,
+  "pct": 97
+ },
+ "EA Sports FC 26": {
+  "id": 18960,
+  "ocName": "EA Sports FC 26",
+  "url": "https://opencritic.com/game/18960/ea-sports-fc-26",
+  "checked": "2026-12-15",
+  "score": 79.9,
+  "tier": "Strong",
+  "reviews": 112,
+  "pct": 80
+ },
+ "Kingdom Come: Deliverance II": {
+  "id": 17486,
+  "ocName": "Kingdom Come: Deliverance II",
+  "url": "https://opencritic.com/game/17486/kingdom-come-deliverance-ii",
+  "checked": "2026-12-15",
+  "score": 89.0,
+  "tier": "Mighty",
+  "reviews": 176,
+  "pct": 95
+ },
+ "Monster Hunter Wilds": {
+  "id": 17483,
+  "ocName": "Monster Hunter Wilds",
+  "url": "https://opencritic.com/game/17483/monster-hunter-wilds",
+  "checked": "2026-12-15",
+  "score": 88.4,
+  "tier": "Mighty",
+  "reviews": 230,
+  "pct": 94
+ },
+ "Call of Duty: Black Ops 7": {
+  "id": 19132,
+  "ocName": "Call of Duty: Black Ops 7",
+  "url": "https://opencritic.com/game/19132/call-of-duty-black-ops-7",
+  "checked": "2026-12-15",
+  "score": 64.4,
+  "tier": "Weak",
+  "reviews": 140,
+  "pct": 36
+ },
+ "Star Wars Episode I: Jedi Power Battles": {
+  "id": 17998,
+  "ocName": "Star Wars Episode I: Jedi Power Battles",
+  "url": "https://opencritic.com/game/17998/star-wars-episode-i-jedi-power-battles",
+  "checked": "2026-12-15",
+  "score": 54.8,
+  "tier": "Weak",
+  "reviews": 50,
+  "pct": 10
+ },
+ "Final Fantasy Tactics \u2013 The Ivalice Chronicles": {
+  "id": 19362,
+  "ocName": "Final Fantasy Tactics - The Ivalice Chronicles",
+  "url": "https://opencritic.com/game/19362/final-fantasy-tactics-the-ivalice-chronicles",
+  "checked": "2026-12-15",
+  "score": 87.8,
+  "tier": "Mighty",
+  "reviews": 122,
+  "pct": 92
+ },
+ "Borderlands 4": {
+  "id": 18111,
+  "ocName": "Borderlands 4",
+  "url": "https://opencritic.com/game/18111/borderlands-4",
+  "checked": "2026-12-15",
+  "score": 82.0,
+  "tier": "Strong",
+  "reviews": 146,
+  "pct": 88
+ },
+ "Silent Hill f": {
+  "id": 18785,
+  "ocName": "Silent Hill f",
+  "url": "https://opencritic.com/game/18785/silent-hill-f",
+  "checked": "2026-12-15",
+  "score": 86,
+  "tier": "Mighty",
+  "reviews": 189,
+  "pct": 88
+ },
+ "Blue Prince": {
+  "id": 18352,
+  "ocName": "Blue Prince",
+  "url": "https://opencritic.com/game/18352/blue-prince",
+  "checked": "2026-12-15",
+  "score": 89.3,
+  "tier": "Mighty",
+  "reviews": 123,
+  "pct": 96
+ },
+ "Assassin's Creed Shadows": {
+  "id": 16792,
+  "ocName": "Assassin's Creed Shadows",
+  "url": "https://opencritic.com/game/16792/assassins-creed-shadows",
+  "checked": "2026-12-15",
+  "score": 81.0,
+  "tier": "Strong",
+  "reviews": 232,
+  "pct": 81
+ },
+ "Sonic Racing: CrossWorlds": {
+  "id": 18727,
+  "ocName": "Sonic Racing: CrossWorlds",
+  "url": "https://opencritic.com/game/18727/sonic-racing-crossworlds",
+  "checked": "2026-12-15",
+  "score": 83.4,
+  "tier": "Strong",
+  "reviews": 131,
+  "pct": 94
+ },
+ "Death Stranding 2: On The Beach": {
+  "id": 18226,
+  "ocName": "Death Stranding 2: On the Beach",
+  "url": "https://opencritic.com/game/18226/death-stranding-2-on-the-beach",
+  "checked": "2026-12-15",
+  "score": 89.5,
+  "tier": "Mighty",
+  "reviews": 203,
+  "pct": 95
+ },
+ "Madden NFL 26": {
+  "id": 18644,
+  "ocName": "Madden NFL 26",
+  "url": "https://opencritic.com/game/18644/madden-nfl-26",
+  "checked": "2026-12-15",
+  "score": 78.8,
+  "tier": "Strong",
+  "reviews": 48,
+  "pct": 69
+ },
+ "Like A Dragon: Pirate Yakuza in Hawaii": {
+  "id": 17748,
+  "ocName": "Like a Dragon: Pirate Yakuza in Hawaii",
+  "url": "https://opencritic.com/game/17748/like-a-dragon-pirate-yakuza-in-hawaii",
+  "checked": "2026-12-15",
+  "score": 81.4,
+  "tier": "Strong",
+  "reviews": 169,
+  "pct": 84
+ },
+ "Metal Gear Solid Delta: Snake Eater": {
+  "id": 18116,
+  "ocName": "Metal Gear Solid Delta: Snake Eater",
+  "url": "https://opencritic.com/game/18116/metal-gear-solid-delta-snake-eater",
+  "checked": "2026-12-15",
+  "score": 85.2,
+  "tier": "Mighty",
+  "reviews": 159,
+  "pct": 89
+ },
+ "Persona 5: The Phantom X": {
+  "id": 18819,
+  "ocName": "Persona 5: The Phantom X",
+  "url": "https://opencritic.com/game/18819/persona-5-the-phantom-x",
+  "checked": "2026-12-15",
+  "score": 74.7,
+  "tier": "Strong",
+  "reviews": 13,
+  "pct": 67
+ },
+ "Dragon Quest Monsters: The Withered World": {
+  "id": 20825,
+  "ocName": "Dragon Quest Monsters: The Withered World",
+  "url": "https://opencritic.com/game/20825/dragon-quest-monsters-the-withered-world",
+  "checked": "2026-12-15",
+  "score": 73.5,
+  "tier": "Fair",
+  "reviews": 71,
+  "pct": 55
+ },
+ "EA Sports College Football 26": {
+  "id": 18613,
+  "ocName": "EA Sports College Football 26",
+  "url": "https://opencritic.com/game/18613/ea-sports-college-football-26",
+  "checked": "2026-12-15",
+  "score": 83.6,
+  "tier": "Mighty",
+  "reviews": 41,
+  "pct": 93
+ },
+ "Phantom Blade Zero": {
+  "id": 19914,
+  "ocName": "Phantom Blade Zero",
+  "url": "https://opencritic.com/game/19914/phantom-blade-zero",
+  "checked": "2026-12-15",
+  "score": 87.9,
+  "tier": "Mighty",
+  "reviews": 119,
+  "pct": 93
  }
 }

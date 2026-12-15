@@ -144,11 +144,22 @@ run rather than burn quota.
 python build_data.py --refresh
 ```
 
-Re-downloads the Game Informer schedule for every year in `schedule.YEARS`,
-re-parses it, and regenerates `index.html`. Without `--refresh` it just
-rebuilds from the local caches (instant). To add a year, append it to
-`YEARS` in `schedule.py`, run with `--refresh`, then `python steam.py` and
-`python steam_details.py` for its Steam data.
+One command updates everything except Wikipedia covers:
+
+1. re-downloads and re-parses the Game Informer schedule for every year in
+   `schedule.YEARS`;
+2. `steam.py` matches new titles on Steam and retries earlier misses
+   (upcoming games often get a store page late);
+3. `steam_details.py` fetches details for new apps and re-fetches any that
+   were still "coming soon" (their dates, art and blurbs change near launch);
+4. checks OpenCritic if `OPENCRITIC_API_KEY` is set (25 searches a day);
+5. regenerates `index.html`.
+
+Expect 10–15 minutes, mostly Steam's rate limit. Add `--art` to also look up
+missing Wikipedia covers (slow, so it is opt-in). Without `--refresh` the
+build just uses the local caches (seconds). To add a year, append it to
+`YEARS` in `schedule.py` and run with `--refresh`. Commit and push afterwards
+to publish.
 
 ---
 

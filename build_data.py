@@ -10,9 +10,12 @@ Sources
                            see wiki_art.py
 
   python build_data.py               # rebuild from cached sources
-  python build_data.py --refresh     # re-download Game Informer + Steam first
+  python build_data.py --refresh     # re-download Game Informer, match new
+                                     # titles on Steam, refresh Steam details for
+                                     # new/unreleased apps, check OpenCritic
   python build_data.py --opencritic  # also check OpenCritic for new reviews
   python build_data.py --art         # also look up missing covers on Wikipedia
+                                     # (slow: Wikipedia throttles; not in --refresh)
 """
 import json, os, re, sys, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -102,6 +105,15 @@ def links(g):
     return out
 
 
+def run(script, *args):
+    """Run a sibling script with this interpreter. (os.system went through
+    cmd.exe, which mangles a command line that starts and ends with quotes.)"""
+    import subprocess
+    r = subprocess.run([sys.executable, "-X", "utf8", P(script), *args], cwd=HERE)
+    if r.returncode:
+        sys.exit(f"{script} failed (exit {r.returncode})")
+
+
 def main():
     refresh = "--refresh" in sys.argv
 
@@ -109,7 +121,11 @@ def main():
         for y in schedule.YEARS:
             print(f"downloading Game Informer {y} schedule...")
             open(P(f"gi{y}.html"), "w", encoding="utf-8").write(get(f"https://gameinformer.com/{y}", 60))
-            os.system(f'"{sys.executable}" "{P("parse_gi.py")}" {y}')
+            run("parse_gi.py", str(y))
+        print("matching titles on Steam...")
+        run("steam.py")
+        print("fetching Steam details for new and unreleased apps...")
+        run("steam_details.py")
 
     games = schedule.load()
     steam = json.load(open(P("steam_cache.json"), encoding="utf-8"))
@@ -165,7 +181,7 @@ def main():
 
     # Games Steam can't illustrate (console exclusives, unlisted PC titles)
     # get their cover from Wikipedia's infobox.
-    if refresh or "--art" in sys.argv:
+    if "--art" in sys.argv:
         wiki_art.fetch([g for g in games if not g.get("steam")])
     covers = wiki_art.covers()
 

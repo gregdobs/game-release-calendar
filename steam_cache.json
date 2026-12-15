@@ -4231,7 +4231,14 @@
   "match": 1.0,
   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3245640/8d0cfdf1b55cd50dd4af0d2c75b58dfe88a3fa1c/capsule_231x87.jpg?t=1787761869"
  },
- "Squadron 42": null,
+ "Squadron 42": {
+  "appid": 4045720,
+  "steamName": "Squadron 42",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4045720/4fa424e3f2079f1639f4fa5b8077185d77145dc5/capsule_231x87.jpg?t=1792672730"
+ },
  "The Eternal Life of Goldman": {
   "appid": 2254950,
   "steamName": "The Eternal Life of Goldman",
@@ -8380,7 +8387,14 @@
   "match": 1.0,
   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2160070/2093c6cfe0a74329a5d2e95a1ad83eacef618cd9/capsule_231x87.jpg?t=1792061695"
  },
- "Final Fantasy XIV: Evercold": null,
+ "Final Fantasy XIV: Evercold": {
+  "appid": 4634220,
+  "steamName": "FINAL FANTASY XIV: Evercold",
+  "metascore": null,
+  "priceCents": 4499,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4634220/fc88f2b3cad9f16be2f28c1613b6235629b95a12/capsule_231x87.jpg?t=1793814462"
+ },
  "Guardians of the Wild Sky": {
   "appid": 1579420,
   "steamName": "Guardians of the Wild Sky",
@@ -9197,5 +9211,992 @@
   "priceCents": null,
   "match": 1.0,
   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3278930/7d4a700b1c23a9667cc0b5be4613af0a481f40d5/capsule_231x87.jpg?t=1789048517"
+ },
+ "R.E.P.O.": {
+  "appid": 3241660,
+  "steamName": "R.E.P.O.",
+  "metascore": null,
+  "priceCents": 649,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/be0c8d662bb4c8749736fd8fe336bc5d27bb3618/capsule_231x87_alt_assets_3.jpg?t=1796910897"
+ },
+ "The Falconeer: Revolution Remaster": {
+  "appid": 1135260,
+  "steamName": "The Falconeer: Revolution Remaster",
+  "metascore": null,
+  "priceCents": 1999,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1135260/a9cb479294d52c2156a12f284c338e373cc45678/capsule_231x87.jpg?t=1795097488"
+ },
+ "Everything is Crab": null,
+ "Stardust: Wish of Witch": {
+  "appid": 3936730,
+  "steamName": "STARDUST: Wish of Witch",
+  "metascore": null,
+  "priceCents": 2499,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3936730/f8a851aa7ac4b025579411c7d143ceddadd555d8/capsule_231x87.jpg?t=1794469439"
+ },
+ "ShantyTown": {
+  "appid": 2434600,
+  "steamName": "ShantyTown",
+  "metascore": 83,
+  "priceCents": 1499,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2434600/45bfd7162447bc82e4b6fea14fcb8105dbdd3ee9/capsule_231x87.jpg?t=1793099832"
+ },
+ "Finding Polka": {
+  "appid": 4161140,
+  "steamName": "Finding Polka",
+  "metascore": null,
+  "priceCents": 649,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4161140/23d302adb18060e6e08963bc4045231d788cf178/capsule_231x87.jpg?t=1797101291"
+ },
+ "Twisted Tower": {
+  "appid": 1575990,
+  "steamName": "Twisted Tower",
+  "metascore": null,
+  "priceCents": 1499,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1575990/4154309e6f82c8a33e400d3fdd95b4bccae5d0f1/capsule_231x87.jpg?t=1793035112"
+ },
+ "Halloween: The Game": {
+  "appid": 3219630,
+  "steamName": "Halloween: The Game",
+  "metascore": null,
+  "priceCents": 3999,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3219630/e0507a9d9a1fed306c87b3576f608b852658dd1a/capsule_231x87.jpg?t=1793124536"
+ },
+ "Dragon Quest Heroes: Torneko's Mystery Dungeon - Classic HD": null,
+ "Flamecraft": {
+  "appid": 3201730,
+  "steamName": "Flamecraft",
+  "metascore": null,
+  "priceCents": 1999,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3201730/82abf20b05b1d17d110379722be9b928577c6ee3/capsule_231x87.jpg?t=1796900917"
+ },
+ "Lawn Mowing Simulator 2": {
+  "appid": 3831210,
+  "steamName": "Lawn Mowing Simulator 2",
+  "metascore": null,
+  "priceCents": 2999,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3831210/ece93c70aec7a01ee8cf721bd2593d4a2a8b69c4/capsule_231x87.jpg?t=1794912075"
+ },
+ "EA Sports FC 27": {
+  "appid": 4080220,
+  "steamName": "EA SPORTS FC\u2122 27",
+  "metascore": null,
+  "priceCents": 3999,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/b2e806003c348d3348774cddb10e5b31cd787ecf/capsule_231x87.jpg?t=1796407205"
+ },
+ "Songs of Glimmerwick": {
+  "appid": 1706510,
+  "steamName": "Songs of Glimmerwick",
+  "metascore": null,
+  "priceCents": 2499,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1706510/d5edd10931e55a5fd22a23d8b0d5ea2e5e8d3e2c/capsule_231x87.jpg?t=1794853038"
+ },
+ "Thank You Bus Driver": {
+  "appid": 5067360,
+  "steamName": "Thank You Bus Driver",
+  "metascore": null,
+  "priceCents": 499,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5067360/6719b5ac6e0ce731d2ec37528fccd61d943c8a26/capsule_231x87.jpg?t=1793061120"
+ },
+ "Mycopunk": {
+  "appid": 3247750,
+  "steamName": "Mycopunk",
+  "metascore": null,
+  "priceCents": 1499,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3247750/6825b608db79ecf83d22fdf3cef7993d7701c451/capsule_231x87.jpg?t=1793358365"
+ },
+ "Tape to Tape": {
+  "appid": 1566200,
+  "steamName": "Tape to Tape",
+  "metascore": null,
+  "priceCents": 1999,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1566200/e4d39007b4611bc105b4ff0b8810f86d9c5e99ab/capsule_231x87.jpg?t=1793653053"
+ },
+ "RetroSpace": {
+  "appid": 2067820,
+  "steamName": "RetroSpace",
+  "metascore": null,
+  "priceCents": 1999,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2067820/878c635ec3463fa246ee3b65cf8c329eb4a9781f/capsule_231x87.jpg?t=1792576612"
+ },
+ "Warrior Cats: Clans of the Forest": {
+  "appid": 3960600,
+  "steamName": "Warrior Cats: Clans of the Forest",
+  "metascore": null,
+  "priceCents": 2999,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3960600/76454c2e2f59de9d7bc2073510b4cf8037de1969/capsule_231x87.jpg?t=1793359232"
+ },
+ "Fangtopia": {
+  "appid": 3010170,
+  "steamName": "Fangtopia",
+  "metascore": null,
+  "priceCents": 974,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3010170/ffd9aec2aee4d59cfa9afba60b6be5b106dd057b/capsule_231x87.jpg?t=1795686720"
+ },
+ "Bao Bao's Cozy Cleaning Service": {
+  "appid": 3832380,
+  "steamName": "Bao Bao's\u2122 Cozy Cleaning Services",
+  "metascore": null,
+  "priceCents": 1499,
+  "match": 0.984,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3832380/d4f3396e6cbdc3e98fad7a4629831922e78cfb8f/capsule_231x87.jpg?t=1793256815"
+ },
+ "Sulfur": {
+  "appid": 2124120,
+  "steamName": "SULFUR",
+  "metascore": null,
+  "priceCents": 2999,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124120/a2a718d4b0bf2f4b7eb00c9936b098df243de4f2/capsule_231x87_alt_assets_10.jpg?t=1796806132"
+ },
+ "Queen's Domain": {
+  "appid": 1799840,
+  "steamName": "Queen's Domain",
+  "metascore": 90,
+  "priceCents": 1599,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/a6f01f7863ee0be19fa710061f41799b84c1f371/capsule_231x87.jpg?t=1796296483"
+ },
+ "Croc 2 Kingdom of the Gobbos": {
+  "appid": 4198360,
+  "steamName": "Croc 2 Kingdom of the Gobbos",
+  "metascore": null,
+  "priceCents": 2999,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4198360/058c4f63d0c33e389292929d77e4a8f1716989d1/capsule_231x87.jpg?t=1794246504"
+ },
+ "MyDear.exe": {
+  "appid": 4255640,
+  "steamName": "MyDear.exe",
+  "metascore": null,
+  "priceCents": 775,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4255640/ad03736f95ae09570159060c23b809b76b9a3909/capsule_231x87.jpg?t=1794573697"
+ },
+ "Loftia": {
+  "appid": 2320980,
+  "steamName": "Loftia",
+  "metascore": null,
+  "priceCents": 2999,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2320980/6ff52a8a7a58aa161b11b838cb6f14abcb68f620/capsule_231x87.jpg?t=1795188383"
+ },
+ "Lightyear Frontier": {
+  "appid": 1677110,
+  "steamName": "Lightyear Frontier",
+  "metascore": null,
+  "priceCents": 2999,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677110/e438913d4e64c2d3db2d68da9f291257c028718c/capsule_231x87_alt_assets_7.jpg?t=1793891345"
+ },
+ "Void/Breaker": {
+  "appid": 2615540,
+  "steamName": "VOID/BREAKER",
+  "metascore": null,
+  "priceCents": 2999,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2615540/9db7019d29703cd0852e4a81271909270f1e8369/capsule_231x87_alt_assets_8.jpg?t=1794245445"
+ },
+ "World of Warcraft: Forever": null,
+ "Where The Seeds Fall": {
+  "appid": 4139580,
+  "steamName": "Where the Seeds Fall",
+  "metascore": null,
+  "priceCents": 999,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4139580/cfd69910201f43449c8dba09c30a202221ff4b6d/capsule_231x87.jpg?t=1796959570"
+ },
+ "Faraway": {
+  "appid": 2831000,
+  "steamName": "Faraway",
+  "metascore": null,
+  "priceCents": 999,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2831000/c8f97ffe1c0f93ea31cb7ddfd8fd8b5ae0aee336/capsule_231x87.jpg?t=1793887212"
+ },
+ "Shrek 2 Remastered": null,
+ "Football Manager 27": {
+  "appid": 4530370,
+  "steamName": "Football Manager 27",
+  "metascore": null,
+  "priceCents": 5999,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530370/3d06aef381c925bb6c091f13be44dd294b205a72/capsule_231x87.jpg?t=1796173149"
+ },
+ "Funeral for the Sun": {
+  "appid": 4088360,
+  "steamName": "Funeral for the Sun",
+  "metascore": null,
+  "priceCents": 1999,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4088360/19d26a8bfaafc8ccba1e0008bb29e791b3cb6d11/capsule_231x87.jpg?t=1794225623"
+ },
+ "Hillthorn": {
+  "appid": 3504050,
+  "steamName": "Hillthorn",
+  "metascore": null,
+  "priceCents": 1499,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3504050/03884245441e000d6fdddb3b9c11cca5617818a9/capsule_231x87.jpg?t=1794923657"
+ },
+ "Stormforge": {
+  "appid": 2826790,
+  "steamName": "Stormforge",
+  "metascore": null,
+  "priceCents": 1999,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2826790/3d611792e09074470068fc5320a8780f7f38ad71/capsule_231x87.jpg?t=1796159185"
+ },
+ "Castlebound": {
+  "appid": 3551820,
+  "steamName": "Castlebound",
+  "metascore": null,
+  "priceCents": 999,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3551820/7740fd055d08269831b146dd426d680e4ad42dee/capsule_231x87.jpg?t=1796489447"
+ },
+ "Derelikt": {
+  "appid": 3810510,
+  "steamName": "DERELIKT",
+  "metascore": 77,
+  "priceCents": 1999,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810510/b0c737a360fd5b97e5a65fe1f3559003c5611c90/capsule_231x87.jpg?t=1794855109"
+ },
+ "Hope in the City": {
+  "appid": 3610790,
+  "steamName": "Hope in the City",
+  "metascore": null,
+  "priceCents": 1999,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3610790/b0a88d4c232487e8f6c2ff795b2ca801ef928a18/capsule_231x87.jpg?t=1796928805"
+ },
+ "Fakin' It XL": {
+  "appid": 5054700,
+  "steamName": "Fakin It XL",
+  "metascore": null,
+  "priceCents": 899,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5054700/361bb75c6d2a5bb5761d1271b8607bb891c522d6/capsule_231x87.jpg?t=1797023247"
+ },
+ "Littlelands": {
+  "appid": 2083660,
+  "steamName": "Littlelands",
+  "metascore": null,
+  "priceCents": 1999,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2083660/4bbe519ec815d6ad1a0d65f810b6c2f6f6531797/capsule_231x87.jpg?t=1795090120"
+ },
+ "Australia Did It: End-of-the-World Railway Defense Business": {
+  "appid": 2396130,
+  "steamName": "Australia Did It: End-of-the-World Railway Defense Business",
+  "metascore": null,
+  "priceCents": 1499,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2396130/56599b697fbab2a02c9cb69fe844ea354b905e84/capsule_231x87.jpg?t=1794938777"
+ },
+ "Flame, Forest & Flood": {
+  "appid": 3096460,
+  "steamName": "Flame, Forest & Flood",
+  "metascore": null,
+  "priceCents": 1499,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3096460/bae1331d940ab4b0eca99092af608dee55f51dad/capsule_231x87.jpg?t=1796711228"
+ },
+ "Spirit Crossing": {
+  "appid": 2321960,
+  "steamName": "Spirit Crossing",
+  "metascore": null,
+  "priceCents": 2999,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2321960/7973c73a8e41786fb4b670cfc3c34cea30d4bab7/capsule_231x87.jpg?t=1794892094"
+ },
+ "Milki Delivery": {
+  "appid": 4259360,
+  "steamName": "Milki Delivery",
+  "metascore": null,
+  "priceCents": 699,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4259360/323dab793597ec6d840011a4272aa37f4048a9f1/capsule_231x87.jpg?t=1795642558"
+ },
+ "Food Devils": {
+  "appid": 2861730,
+  "steamName": "Food Devils",
+  "metascore": null,
+  "priceCents": 1999,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2861730/fd19c4924f8c7b07808dd103ff7a81c95c1ed6b5/capsule_231x87.jpg?t=1795614937"
+ },
+ "Catharsis: The Last of Atelier": {
+  "appid": 4995880,
+  "steamName": "CaTHaRSiS\u301cThe last of atelier\u301c",
+  "metascore": null,
+  "priceCents": 899,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4995880/bf27e5ea558bb04ffdb3e3e0838a51c0326797f4/capsule_231x87.jpg?t=1796092610"
+ },
+ "Dumpster Gang": {
+  "appid": 2870790,
+  "steamName": "Dumpster Gang",
+  "metascore": null,
+  "priceCents": 849,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/445964dd45c198cc6c524bb29b1dc7b519aeda09/capsule_231x87.jpg?t=1796397053"
+ },
+ "Hope Timbre": {
+  "appid": 2873610,
+  "steamName": "Hope Timbre",
+  "metascore": null,
+  "priceCents": 799,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2873610/a0d7c241a129de4297ac50497aa2dcdf242236d2/capsule_231x87.jpg?t=1796307025"
+ },
+ "Hunger": {
+  "appid": 1752080,
+  "steamName": "HUNGER",
+  "metascore": null,
+  "priceCents": 3595,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/capsule_231x87.jpg?t=1796336786"
+ },
+ "A Game About Digging A Hole Together": {
+  "appid": 4018610,
+  "steamName": "A Game About Digging A Hole\u2122 Together",
+  "metascore": null,
+  "priceCents": 599,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4018610/68ed90157986648495c02616be630f18642b89f5/capsule_231x87.jpg?t=1796722594"
+ },
+ "The Journey Home": {
+  "appid": 519170,
+  "steamName": "The Journey Home",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/519170/capsule_231x87.jpg?t=1471908174"
+ },
+ "Trollheim: Gnomes": {
+  "appid": 4139890,
+  "steamName": "TROLLHEIM: GNOMES",
+  "metascore": null,
+  "priceCents": 1999,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4139890/ffb74e79bf0a00b4e28679e98ac834e83cbd34d4/capsule_231x87_alt_assets_2.jpg?t=1796984955"
+ },
+ "Waltz and Jam": {
+  "appid": 2686570,
+  "steamName": "Waltz and Jam",
+  "metascore": 85,
+  "priceCents": 2124,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2686570/7314e7b13896ad8a13478dbb78ba5a7bb499da92/capsule_231x87.jpg?t=1796709170"
+ },
+ "Edenfall: Legacy of the First Wardens": {
+  "appid": 2249060,
+  "steamName": "Edenfall: Legacy of the First Wardens",
+  "metascore": null,
+  "priceCents": 1699,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2249060/e3caa8a2894c6921b243910ff38e7b07a0424431/capsule_231x87.jpg?t=1796806922"
+ },
+ "Winter Whiskers": {
+  "appid": 4484810,
+  "steamName": "Winter Whiskers",
+  "metascore": null,
+  "priceCents": 479,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4484810/f332dd3082b37372e33ba2f62062c0fcd87e01dd/capsule_231x87.jpg?t=1796854831"
+ },
+ "Drunken Goddess Reflux": null,
+ "Silver Palace": null,
+ "Quest Quest": {
+  "appid": 4651960,
+  "steamName": "Quest Quest",
+  "metascore": null,
+  "priceCents": 849,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4651960/03aba59492ab04d071cded4481bdd6a4432b7bd2/capsule_231x87.jpg?t=1796914331"
+ },
+ "Sandcastle": {
+  "appid": 3216520,
+  "steamName": "Sandcastle",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/f79efaa7df72512532f4cb89c976a7cefd5ed172/capsule_231x87.jpg?t=1796897280"
+ },
+ "Children's Garden": null,
+ "Company of Heroes 3": {
+  "appid": 1677280,
+  "steamName": "Company of Heroes 3",
+  "metascore": 81,
+  "priceCents": 5999,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677280/capsule_231x87.jpg?t=1795631043"
+ },
+ "Emberville": {
+  "appid": 2295170,
+  "steamName": "Emberville",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2295170/ad089cece8b69edd93d675684bf48b244c06e461/capsule_231x87.jpg?t=1795649607"
+ },
+ "Grindworm": {
+  "appid": 3717830,
+  "steamName": "GRINDWORM",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717830/4ea26f2827e0e270b87c39a8680c647e839904c6/capsule_231x87.jpg?t=1796608373"
+ },
+ "Paper Shredder": {
+  "appid": 4894750,
+  "steamName": "Paper Shredder",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4894750/e08498b9ce0c86864d3d5686e386029cb1b30c2d/capsule_231x87.jpg?t=1796809564"
+ },
+ "Broken Sword - The Smoking Mirror: Reforged": null,
+ "Pry Into The Void": {
+  "appid": 1234990,
+  "steamName": "Pry Into The Void",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1234990/87cd7e6891b449c5ba97422291d0e425cbd2609b/capsule_231x87.jpg?t=1796921869"
+ },
+ "Storyteller: Special Edition": null,
+ "Goeland: Seagull Adventure": {
+  "appid": 2531840,
+  "steamName": "Goeland: Seagull Adventure",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531840/4840d5faca98c7573f9e073a295ce7270d27668c/capsule_231x87.jpg?t=1797130764"
+ },
+ "RollerCoaster Tycoon Wonderworks": {
+  "appid": 4734550,
+  "steamName": "RollerCoaster Tycoon\u00ae Wonderworks",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4734550/1cfe2890dc2b9710bb480dff2fa00e523ddf2f2e/capsule_231x87.jpg?t=1796924734"
+ },
+ "Mirth Island": {
+  "appid": 2410360,
+  "steamName": "Mirth Island",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2410360/82ba28044cbf39cf605e1bd091aef50d52ce36c1/capsule_231x87.jpg?t=1796210168"
+ },
+ "Nioh 3: Complete Edition": null,
+ "Wardens of Avalon": {
+  "appid": 2409660,
+  "steamName": "Wardens of Avalon",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2409660/a51a39aeaa289db5835ea98665ed3f0416b06757/capsule_231x87.jpg?t=1796334067"
+ },
+ "The Road of Dust and Sorrow": {
+  "appid": 3895110,
+  "steamName": "The Road of Dust and Sorrow",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3895110/a2d0f968c199186a4e25eeef3630bb5ade5333a7/capsule_231x87.jpg?t=1794426365"
+ },
+ "Fool King": {
+  "appid": 4380860,
+  "steamName": "Fool King",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4380860/64aa519926c870d8b330b52d874391604d56c843/capsule_231x87.jpg?t=1796908067"
+ },
+ "Cassette Beasts 2002": {
+  "appid": 3802140,
+  "steamName": "Cassette Beasts 2002",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3802140/b7b2dcee71f145eaa5a16eaaca2fbe66df4b7443/capsule_231x87.jpg?t=1796376724"
+ },
+ "Warhammer 40,000: Dark Heresy": {
+  "appid": 3710600,
+  "steamName": "Warhammer 40,000: Dark Heresy",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710600/05a364ddb21750dd54a7dec8ad759823729850e7/capsule_231x87.jpg?t=1797246959"
+ },
+ "Nautus": {
+  "appid": 2917940,
+  "steamName": "NAUTUS",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2917940/31411c5050cedbf77f2c210ed29d4e2bd07c9d42/capsule_231x87.jpg?t=1796950417"
+ },
+ "Psycho Dead": {
+  "appid": 3018390,
+  "steamName": "PSYCHO DEAD",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3018390/18d56ef685354452bbc10b5153927f82ee4239b3/capsule_231x87.jpg?t=1795207613"
+ },
+ "Injustice 3": {
+  "appid": 4266320,
+  "steamName": "Injustice\u2122 3",
+  "metascore": null,
+  "priceCents": 6999,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4266320/4590d09b4158d09c47bfaf08cfdf9dc9e908d0f7/capsule_231x87.jpg?t=1797015369"
+ },
+ "The Talos Principle 3": {
+  "appid": 3703630,
+  "steamName": "The Talos Principle 3",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3703630/b89e2e16ae99a4c5d44690e2f8015e468af5116e/capsule_231x87.jpg?t=1796332144"
+ },
+ "Back 4 Blood 2": {
+  "appid": 2411680,
+  "steamName": "Back 4 Blood 2",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2411680/67bd0a06f27982725b9c5fbf57487d73cb27047b/capsule_231x87.jpg?t=1796962559"
+ },
+ "Sword & Fairy: The Twin Blade": {
+  "appid": 4454130,
+  "steamName": "Sword & Fairy: The Twin Blades",
+  "metascore": null,
+  "priceCents": null,
+  "match": 0.984,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4454130/31b6485ec637058b9c16e5dccc735a27e08815d1/capsule_231x87.jpg?t=1796973199"
+ },
+ "Showa American Story": {
+  "appid": 1687540,
+  "steamName": "Showa American Story",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1687540/6f5122c4b66edd84f19d0e728bb4de8a04ceca85/capsule_231x87.jpg?t=1795861217"
+ },
+ "Alien Trilogy: Definitive Edition": {
+  "appid": 5023310,
+  "steamName": "Alien Trilogy: Definitive Edition",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5023310/aedfac3ffcaacf17d14292db103f25008fc4ebb2/capsule_231x87.jpg?t=1796769201"
+ },
+ "All Army Attack": {
+  "appid": 4128840,
+  "steamName": "All Army Attack",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4128840/0e8d4146bec9474a1b2e1f10837f67e51791a0d3/capsule_231x87.jpg?t=1794842249"
+ },
+ "Armored Core Prisoner's Vigil": {
+  "appid": 4413800,
+  "steamName": "ARMORED CORE PRISONER'S VIGIL",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4413800/42cbfc5d242267d8b387621cb9a5043ebc8294d1/capsule_231x87.jpg?t=1797016312"
+ },
+ "Bakudo": {
+  "appid": 2275860,
+  "steamName": "BAKUDO",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2275860/2b75a96f21ac77c4b393571e0df4d23c717cafbe/capsule_231x87.jpg?t=1795512056"
+ },
+ "Bestiario": {
+  "appid": 2760720,
+  "steamName": "Bestiario",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2760720/0b136756da35869ec458df8ff1bea023727a8636/capsule_231x87.jpg?t=1790279080"
+ },
+ "Call to Arms: Panzer Elite": {
+  "appid": 1343070,
+  "steamName": "Call to Arms: Panzer Elite",
+  "metascore": null,
+  "priceCents": 749,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1343070/09d12e4cf1c4593287ff239af49236bd20fdf820/capsule_231x87.jpg?t=1797002044"
+ },
+ "Chums": {
+  "appid": 4717620,
+  "steamName": "CHUMS",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4717620/9d9fdef55387fe326f4ae2b339aff61aa94793b3/capsule_231x87.jpg?t=1797062048"
+ },
+ "Basalt: The Cursed Vein": {
+  "appid": 3930130,
+  "steamName": "Basalt: The Cursed Vein",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3930130/d962c2972044ea206d25c366ac235f803d91e0c9/capsule_231x87.jpg?t=1796336408"
+ },
+ "Conan: The Black Pyramid": {
+  "appid": 5367670,
+  "steamName": "Conan: The Black Pyramid",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5367670/7464b3e2cbb8029c73006dac68b386893d4fde42/capsule_231x87.jpg?t=1796650200"
+ },
+ "Crossfire": {
+  "appid": 4687500,
+  "steamName": "Crossfire",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4687500/f88e8a5fdc27e6bce083520f1022cda4ebecd572/capsule_231x87.jpg?t=1797091934"
+ },
+ "Deadzone Rogue 2": {
+  "appid": 4465790,
+  "steamName": "Deadzone Rogue 2",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4465790/3e5969512f0589b51154de634600d60b49183260/capsule_231x87.jpg?t=1792493592"
+ },
+ "Dogs vs Robots": {
+  "appid": 5493330,
+  "steamName": "Dogs vs Robots",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5493330/028c63f6ccd8c833afe27879b39721306391689d/capsule_231x87.jpg?t=1797292799"
+ },
+ "Dawnfire": {
+  "appid": 5322830,
+  "steamName": "Dawnfire",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5322830/0f18df5bb035f1e961ebb4a2623e49df9e5255cf/capsule_231x87.jpg?t=1796960583"
+ },
+ "Frostpunk 1886": {
+  "appid": 3645160,
+  "steamName": "Frostpunk: 1886",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3645160/c151e585bca1526ddf3a9ad274a0c48345edcb22/capsule_231x87.jpg?t=1795432532"
+ },
+ "Floor Plan: Slap Out of It!": {
+  "appid": 3564410,
+  "steamName": "Floor Plan: Slap Out Of It!",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3564410/2787fe6188d17d5af6f82c7be8333a11c8d5dcfa/capsule_231x87.jpg?t=1794595557"
+ },
+ "Gang of Frogs": {
+  "appid": 3081510,
+  "steamName": "Gang of Frogs",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3081510/57eadd0812880c4c43d29b3bf8affff52c9fc97b/capsule_231x87.jpg?t=1797264180"
+ },
+ "Goodbye Seoul": {
+  "appid": 2551550,
+  "steamName": "Goodbye Seoul",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2551550/30ad230672c7feda09f84bcd961a3f0412d94277/capsule_231x87.jpg?t=1797309642"
+ },
+ "Greak 2: Alliance of the Storms": {
+  "appid": 4216840,
+  "steamName": "Greak 2: Alliance of the Storms ",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4216840/0cd52b4931834384c56386aa799754b38f139f06/capsule_231x87.jpg?t=1788537033"
+ },
+ "Haunted Paws": {
+  "appid": 2861080,
+  "steamName": "Haunted Paws",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2861080/9c4d134709154f1fac9f043c52df3123062a2b6f/capsule_231x87.jpg?t=1793198245"
+ },
+ "Honkai: Nexus Anima": null,
+ "Hookeye": {
+  "appid": 4670350,
+  "steamName": "Hookeye",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4670350/a482e4545186af87c9aab4504c7b5603bcc5540a/capsule_231x87.jpg?t=1795992312"
+ },
+ "Hyperyuki: Snowboard Syndicate": {
+  "appid": 3082730,
+  "steamName": "HYPERyuki: Snowboard Syndicate ",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3082730/35e3838445feb01766825cb227e27b5b00d82aab/capsule_231x87.jpg?t=1796851301"
+ },
+ "Infinity Knights: Xross": {
+  "appid": 2784920,
+  "steamName": "Infinity Knights: Xross",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2784920/capsule_231x87.jpg?t=1793761011"
+ },
+ "Judas": {
+  "appid": 388860,
+  "steamName": "Judas",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388860/5b69d02005995a12ebd62a7cec68e74f49ff3a7a/capsule_231x87.jpg?t=1796959613"
+ },
+ "Lufona: Lior's Nocturne": {
+  "appid": 4924600,
+  "steamName": "LUFONA: Lior's Nocturne",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4924600/a19449ff2fc652be5cb3d36370107360b8782fe8/capsule_231x87.jpg?t=1796950805"
+ },
+ "Lost Order": {
+  "appid": 2467240,
+  "steamName": "Lost Order",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2467240/c0a32c7ce714d6f4376ff73442f3f2a59b28b492/capsule_231x87.jpg?t=1796992877"
+ },
+ "Kitsune: The Journey of Adashino": {
+  "appid": 2065580,
+  "steamName": "Kitsune: The Journey of Adashino",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2065580/capsule_231x87.jpg?t=1794973361"
+ },
+ "Machinarium 2": {
+  "appid": 1619280,
+  "steamName": "Machinarium 2",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1619280/6cd8e1dc94fba77ce292fa3faec12abba62ae638/capsule_231x87.jpg?t=1796994277"
+ },
+ "Marvel's Iron Man": {
+  "appid": 2494670,
+  "steamName": "Marvel's Iron Man",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2494670/7e40dc3e571875fec4e2965129c63593637b7af5/capsule_231x87.jpg?t=1796670109"
+ },
+ "Nickelodeon Cozy Adventures": {
+  "appid": 3960570,
+  "steamName": "Nickelodeon Cozy Adventures",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3960570/3dfa3831c408edf15ed0d5b015a1defc3b7dbd5e/capsule_231x87.jpg?t=1796734738"
+ },
+ "March of Giants": {
+  "appid": 1924600,
+  "steamName": "March of Giants",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1924600/ae08e83db552a66cb6ded52b3618e74b12aadf8e/capsule_231x87.jpg?t=1792421974"
+ },
+ "Prison Architect 2": {
+  "appid": 1257610,
+  "steamName": "Prison Architect 2",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1257610/56b7446cce48ac090d1f06670ff0143aabc5b55c/capsule_231x87.jpg?t=1796384745"
+ },
+ "Ritual Tides": {
+  "appid": 3548810,
+  "steamName": "Ritual Tides",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3548810/f57ea60038b0480de23880deaaf4892d64ca1923/capsule_231x87.jpg?t=1797023356"
+ },
+ "Perfect Hosts": {
+  "appid": 3589410,
+  "steamName": "Perfect Hosts",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3589410/50b8e4cf46642385f30f32212bfc9c0d01362f80/capsule_231x87.jpg?t=1796334479"
+ },
+ "Schedule I": {
+  "appid": 3164500,
+  "steamName": "Schedule I",
+  "metascore": null,
+  "priceCents": 1999,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3164500/986ee9a7a25cb0e61d1530cc3cd7e3e06aa68733/capsule_231x87.jpg?t=1785744977"
+ },
+ "Salt and Sacrilege": {
+  "appid": 2784900,
+  "steamName": "Salt and Sacrilege",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2784900/d26e53b1cf4c08fb7e6399998b5d33f91fee7720/capsule_231x87.jpg?t=1796835842"
+ },
+ "Robot Rhapsody": {
+  "appid": 3758170,
+  "steamName": "Robot Rhapsody",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3758170/4cc8ac23c3e9593bf4c0a96daf467292c5d2ce72/capsule_231x87.jpg?t=1784152423"
+ },
+ "Song of Horror: Enhanced Edition": {
+  "appid": 5528520,
+  "steamName": "Song of Horror: Enhanced Edition",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5528520/98673aa1a49f14f84df39fb31b8c9ebca3c8f06c/capsule_231x87.jpg?t=1795516519"
+ },
+ "Tales of the Abyss Reprise": {
+  "appid": 2574710,
+  "steamName": "Tales of the Abyss Reprise",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2574710/5275ae454174426391793c491e00a5f4e3a530c6/capsule_231x87.jpg?t=1797010833"
+ },
+ "Tenjutsu": {
+  "appid": 1363940,
+  "steamName": "Tenjutsu",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363940/ba7f2c8748054159ffdfdde063be8881b3d180c8/capsule_231x87.jpg?t=1796849037"
+ },
+ "The Simpsons: Hit & Run": {
+  "appid": 4231510,
+  "steamName": "The Simpsons\u2122: Hit & Run",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231510/06a9de2756cb3eff433b6d67b1d3fad0b23f4091/capsule_231x87.jpg?t=1796966043"
+ },
+ "The Guild 1 Remake: Europa 1410": {
+  "appid": 2977260,
+  "steamName": "The Guild 1 Remake: Europa 1410",
+  "metascore": null,
+  "priceCents": 2999,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2977260/ac85bb22b317feeb5f4d2b6f56ac80feeedc9c54/capsule_231x87.jpg?t=1789971895"
+ },
+ "Threads of Time": {
+  "appid": 2090210,
+  "steamName": "Threads of Time",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2090210/3a94112e98fac6ba9fe1ece51badf290ee828029/capsule_231x87.jpg?t=1793201251"
+ },
+ "Too Deep To Quit": {
+  "appid": 4182190,
+  "steamName": "Too Deep To Quit",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4182190/6deeac0639641d670a3a6d947704043d173e1ad8/capsule_231x87.jpg?t=1796637479"
+ },
+ "Thief: Reign of Ash": {
+  "appid": 4708820,
+  "steamName": "Thief: Reign of Ash",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4708820/f18054c0e2481cd71a6bfc14f4d678afbe0d751c/capsule_231x87.jpg?t=1796332544"
+ },
+ "Vindictus: Defying Fate": {
+  "appid": 2814860,
+  "steamName": "Vindictus: Defying Fate",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2814860/dbd9aa1b6f3e3198e78ee8bfe3350fc6176f199f/capsule_231x87.jpg?t=1796968452"
+ },
+ "Warhammer Blood Bowl": {
+  "appid": 4245200,
+  "steamName": "Warhammer Blood Bowl",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4245200/305913edc87cc18d2ec250a50a83ced02cafcb12/capsule_231x87.jpg?t=1795605561"
+ },
+ "Wild Wild Eden": {
+  "appid": 2478130,
+  "steamName": "Wild Wild Eden",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2478130/4ad04a8718b4dfddac893c7fdb3becf26f76cf15/capsule_231x87.jpg?t=1796359716"
+ },
+ "Warrants: A Ready or Not Story": {
+  "appid": 5669760,
+  "steamName": "Warrants: A Ready or Not Story",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669760/cecb6dc4be5ae7f13f5aa74840a7d33acbc382ea/capsule_231x87.jpg?t=1796955486"
+ },
+ "Winds of Viridia": {
+  "appid": 5178570,
+  "steamName": "Winds of Viridia",
+  "metascore": null,
+  "priceCents": null,
+  "match": 1.0,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5178570/eea0e8b1bd0bbc27233fc5985a9170460429c66a/capsule_231x87.jpg?t=1794369539"
  }
 }

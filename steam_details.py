@@ -13,7 +13,9 @@ OUT = P("steam_details.json")
 steam = json.load(open(P("steam_cache.json"), encoding="utf-8"))
 ids = sorted({v["appid"] for v in steam.values() if v})
 done = json.load(open(OUT, encoding="utf-8")) if os.path.exists(OUT) else {}
-todo = [i for i in ids if str(i) not in done]
+# New apps, plus ones that were still "coming soon" last time: their release
+# date, art and blurb change as launch approaches.
+todo = [i for i in ids if str(i) not in done or (done[str(i)] or {}).get("soon")]
 print(f"{len(ids)} apps total, {len(done)} cached, {len(todo)} to fetch", flush=True)
 
 lock = threading.Lock()

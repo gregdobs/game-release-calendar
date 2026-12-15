@@ -2000,15 +2000,6 @@
    "gi": "https://gameinformer.com/product/goat-simulator-3"
   },
   {
-   "name": "Temtem: Swarm",
-   "date": "2026-04-01",
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/temtem-swarm"
-  },
-  {
    "name": "Cursed Words",
    "date": "2026-04-02",
    "platforms": [
@@ -2047,6 +2038,16 @@
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/motionrec"
+  },
+  {
+   "name": "Temtem: Swarm",
+   "date": "2026-04-02",
+   "platforms": [
+    "PS5",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/temtem-swarm"
   },
   {
    "name": "It Has My Face",
@@ -2440,6 +2441,15 @@
    "gi": "https://gameinformer.com/product/opus-prism-peak"
   },
   {
+   "name": "Overwatch (2023)",
+   "date": "2026-04-16",
+   "platforms": [
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/overwatch-2023"
+  },
+  {
    "name": "Scriptorium: Master of Manuscripts",
    "date": "2026-04-16",
    "platforms": [
@@ -2447,6 +2457,15 @@
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/scriptorium-master-of-manuscripts"
+  },
+  {
+   "name": "ShantyTown",
+   "date": "2026-04-16",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/shantytown"
   },
   {
    "name": "Sintopia",
@@ -2730,18 +2749,6 @@
    "gi": "https://gameinformer.com/product/far-far-west-early-access"
   },
   {
-   "name": "He-Man & the Masters of the Universe: Dragon Pearl of Destruction",
-   "date": "2026-04-28",
-   "platforms": [
-    "PS5",
-    "Xbox Series",
-    "Switch",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/he-man-the-masters-of-the-universe-dragon-pearl-of-destruction"
-  },
-  {
    "name": "Lunchbreak Tactics",
    "date": "2026-04-28",
    "platforms": [
@@ -3013,15 +3020,6 @@
    "gi": "https://gameinformer.com/product/dead-as-disco-early-access"
   },
   {
-   "name": "Handmancers",
-   "date": "2026-05-05",
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": true,
-   "gi": "https://gameinformer.com/product/handmancers-early-access"
-  },
-  {
    "name": "Motorslice",
    "date": "2026-05-05",
    "platforms": [
@@ -3100,6 +3098,15 @@
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/will-follow-the-light"
+  },
+  {
+   "name": "Everything is Crab",
+   "date": "2026-05-08",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/everything-is-crab"
   },
   {
    "name": "Battlestar Galactica: Scattered Hopes",
@@ -3604,6 +3611,15 @@
    "gi": "https://gameinformer.com/product/rollercoaster-tycoon-classic"
   },
   {
+   "name": "Stardust: Wish of Witch",
+   "date": "2026-05-28",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/stardust-wish-of-witch"
+  },
+  {
    "name": "Story of Seasons: Grand Bazaar",
    "date": "2026-05-28",
    "platforms": [
@@ -3621,15 +3637,6 @@
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/stray"
-  },
-  {
-   "name": "Wandering Sword",
-   "date": "2026-05-28",
-   "platforms": [
-    "PS5"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/wandering-sword"
   },
   {
    "name": "Little Nightmares II Enhanced Edition",
@@ -4211,15 +4218,6 @@
    "gi": "https://gameinformer.com/product/dimhaven-the-lost-source"
   },
   {
-   "name": "Sonic Frontiers",
-   "date": "2026-06-23",
-   "platforms": [
-    "Switch 2"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/sonic-frontiers"
-  },
-  {
    "name": "Sonic Frontiers Definitive Edition",
    "date": "2026-06-23",
    "platforms": [
@@ -4424,8 +4422,6 @@
    "name": "Backyard Baseball",
    "date": "2026-07-09",
    "platforms": [
-    "PS5",
-    "Xbox Series",
     "PC",
     "Mac"
    ],
@@ -4647,8 +4643,7 @@
    "date": "2026-07-16",
    "platforms": [
     "Switch 2",
-    "Switch",
-    "PC"
+    "Switch"
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/culdcept-begins"
@@ -4745,6 +4740,16 @@
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/fading-echo"
+  },
+  {
+   "name": "Retrace the Light",
+   "date": "2026-07-21",
+   "platforms": [
+    "PS5",
+    "Xbox Series"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/retrace-the-light"
   },
   {
    "name": "Scarlet Deer Inn",
@@ -5222,15 +5227,6 @@
    "gi": "https://gameinformer.com/product/sovereign-tower"
   },
   {
-   "name": "Expeditions: Samurai",
-   "date": "2026-08-07",
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": true,
-   "gi": "https://gameinformer.com/product/expeditions-samurai-early-access"
-  },
-  {
    "name": "T.W.I.R.L.",
    "date": "2026-08-10",
    "platforms": [
@@ -5256,6 +5252,15 @@
    ],
    "earlyAccess": true,
    "gi": "https://gameinformer.com/product/echoes-of-mystralia-early-access"
+  },
+  {
+   "name": "Finding Polka",
+   "date": "2026-08-11",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/finding-polka"
   },
   {
    "name": "Ledgerbound",
@@ -5327,6 +5332,8 @@
    "date": "2026-08-13",
    "platforms": [
     "PS5",
+    "Xbox Series",
+    "Switch",
     "PC"
    ],
    "earlyAccess": false,
@@ -5397,15 +5404,6 @@
    "gi": "https://gameinformer.com/product/entropy-early-access"
   },
   {
-   "name": "REKA",
-   "date": "2026-08-18",
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/reka"
-  },
-  {
    "name": "Starsand Island",
    "date": "2026-08-18",
    "platforms": [
@@ -5429,6 +5427,15 @@
    "gi": "https://gameinformer.com/product/the-sinking-city-2"
   },
   {
+   "name": "Twisted Tower",
+   "date": "2026-08-18",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/twisted-tower"
+  },
+  {
    "name": "Vapor World: Over the Mind",
    "date": "2026-08-18",
    "platforms": [
@@ -5446,6 +5453,15 @@
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/1000xresist"
+  },
+  {
+   "name": "Another Crab's Treasure",
+   "date": "2026-08-20",
+   "platforms": [
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/another-crabs-treasure"
   },
   {
    "name": "DayZ",
@@ -5467,6 +5483,16 @@
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/dogpile"
+  },
+  {
+   "name": "Fantasy Life i: The Girl Who Steals Time",
+   "date": "2026-08-20",
+   "platforms": [
+    "iOS",
+    "Android"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/fantasy-life-i-the-girl-who-steals-time"
   },
   {
    "name": "Mexican Ninja",
@@ -5716,6 +5742,15 @@
    "gi": "https://gameinformer.com/product/crimson-moon"
   },
   {
+   "name": "WheelMates",
+   "date": "2026-09-01",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/wheelmates"
+  },
+  {
    "name": "Moonlighter 2: The Endless Vault",
    "date": "2026-09-02",
    "platforms": [
@@ -5758,6 +5793,15 @@
    "gi": "https://gameinformer.com/product/cosmo-tales-early-access"
   },
   {
+   "name": "Keeper",
+   "date": "2026-09-03",
+   "platforms": [
+    "PS5"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/keeper"
+  },
+  {
    "name": "Marsupilami 2 - Salsa Palombia",
    "date": "2026-09-03",
    "platforms": [
@@ -5788,6 +5832,15 @@
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/orbitals"
+  },
+  {
+   "name": "SoulQuest",
+   "date": "2026-09-03",
+   "platforms": [
+    "Switch"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/soulquest"
   },
   {
    "name": "SpeedRunners 2: King Of Speed",
@@ -5852,25 +5905,16 @@
    "gi": "https://gameinformer.com/product/teenage-mutant-ninja-turtles-arcade-wrath-of-the-mutants-ninja-edition"
   },
   {
-   "name": "WheelMates",
-   "date": "2026-09-07",
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/wheelmates"
-  },
-  {
-   "name": "Broke Wizards",
+   "name": "Aerial_Knight's MrFreezy",
    "date": "2026-09-08",
    "platforms": [
-    "PC"
+    "PS5"
    ],
    "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/broke-wizards"
+   "gi": "https://gameinformer.com/product/aerial_knights-mrfreezy"
   },
   {
-   "name": "Halloween",
+   "name": "Halloween: The Game",
    "date": "2026-09-08",
    "platforms": [
     "PS5",
@@ -5878,7 +5922,7 @@
     "PC"
    ],
    "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/halloween"
+   "gi": "https://gameinformer.com/product/halloween-the-game"
   },
   {
    "name": "Lara Croft and the Temple of Osiris",
@@ -5900,6 +5944,37 @@
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/mewgenics"
+  },
+  {
+   "name": "Crisis Core: Final Fantasy VII Reunion",
+   "date": "2026-09-09",
+   "platforms": [
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/crisis-core-final-fantasy-vii-reunion"
+  },
+  {
+   "name": "Dragon Quest Heroes: Torneko's Mystery Dungeon - Classic HD",
+   "date": "2026-09-09",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "Switch 2",
+    "Switch",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/dragon-quest-heroes-tornekos-mystery-dungeon-classic-hd"
+  },
+  {
+   "name": "Meccha Chameleon",
+   "date": "2026-09-09",
+   "platforms": [
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/meccha-chameleon"
   },
   {
    "name": "Valheim",
@@ -5976,6 +6051,17 @@
    "gi": "https://gameinformer.com/product/the-legend-of-heroes-trails-to-azure"
   },
   {
+   "name": "The Royal Writ",
+   "date": "2026-09-10",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "Switch"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/the-royal-writ"
+  },
+  {
    "name": "Wardogs",
    "date": "2026-09-10",
    "platforms": [
@@ -6004,6 +6090,15 @@
    "gi": "https://gameinformer.com/product/truck-kun-is-supporting-me-from-another-world"
   },
   {
+   "name": "Destroy All Humans 2: Reprobed",
+   "date": "2026-09-15",
+   "platforms": [
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/destroy-all-humans-2-reprobed"
+  },
+  {
    "name": "Marvel's Wolverine",
    "date": "2026-09-15",
    "platforms": [
@@ -6018,6 +6113,7 @@
    "platforms": [
     "PS5",
     "Xbox Series",
+    "Switch 2",
     "PC"
    ],
    "earlyAccess": false,
@@ -6052,6 +6148,15 @@
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/fallen-tear-the-ascension"
+  },
+  {
+   "name": "Little Witch in the Woods",
+   "date": "2026-09-16",
+   "platforms": [
+    "Switch"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/little-witch-in-the-woods"
   },
   {
    "name": "Roman Sands RE:Build",
@@ -6120,6 +6225,17 @@
    "gi": "https://gameinformer.com/product/endless-legend-2"
   },
   {
+   "name": "Fading Echo",
+   "date": "2026-09-17",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/fading-echo"
+  },
+  {
    "name": "Fire Emblem: Fortune's Weave",
    "date": "2026-09-17",
    "platforms": [
@@ -6127,6 +6243,18 @@
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/fire-emblem-fortunes-weave"
+  },
+  {
+   "name": "Flamecraft",
+   "date": "2026-09-17",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "Switch",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/flamecraft"
   },
   {
    "name": "Fountains",
@@ -6167,19 +6295,6 @@
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/trails-in-the-sky-2nd-chapter"
-  },
-  {
-   "name": "Trine 6: Together in Time",
-   "date": "2026-09-17",
-   "platforms": [
-    "PS5",
-    "Xbox Series",
-    "Switch 2",
-    "Switch",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/trine-6-together-in-time"
   },
   {
    "name": "Trivia Murder Party III",
@@ -6243,6 +6358,15 @@
    "gi": "https://gameinformer.com/product/dressmaker"
   },
   {
+   "name": "Undusted: Letters From The Past",
+   "date": "2026-09-21",
+   "platforms": [
+    "Mac"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/undusted-letters-from-the-past"
+  },
+  {
    "name": "Dune: Awakening",
    "date": "2026-09-22",
    "platforms": [
@@ -6287,6 +6411,26 @@
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/aniimo"
+  },
+  {
+   "name": "Lawn Mowing Simulator 2",
+   "date": "2026-09-23",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/lawn-mowing-simulator-2"
+  },
+  {
+   "name": "Otterly Lost",
+   "date": "2026-09-23",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/otterly-lost"
   },
   {
    "name": "Qliphah in Providence's Shadow",
@@ -6339,6 +6483,20 @@
    "gi": "https://gameinformer.com/product/dragon-quest-xi-s-echoes-of-an-elusive-age-definitive-edition"
   },
   {
+   "name": "EA Sports FC 27",
+   "date": "2026-09-24",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "Switch 2",
+    "PS4",
+    "Xbox One",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/ea-sports-fc-27"
+  },
+  {
    "name": "Garfield \u2013 Escape from Monday",
    "date": "2026-09-24",
    "platforms": [
@@ -6360,15 +6518,6 @@
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/kingdom-rush-6-genesis"
-  },
-  {
-   "name": "Otterly Lost",
-   "date": "2026-09-24",
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/otterly-lost"
   },
   {
    "name": "Shinobi: Art of Vengeance",
@@ -6421,6 +6570,17 @@
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/aliens-fireteam-elite-2"
+  },
+  {
+   "name": "Keep Driving",
+   "date": "2026-09-28",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "Switch"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/keep-driving"
   },
   {
    "name": "Unshine Arcade",
@@ -6486,15 +6646,31 @@
    "gi": "https://gameinformer.com/product/way-of-the-hunter-2"
   },
   {
-   "name": "Don't Fret",
-   "date": "2026-10-01",
+   "name": "Middle-earth: Shadow of Mordor Game of the Year Edition",
+   "date": "2026-09-30",
    "platforms": [
-    "PS5",
-    "Xbox Series",
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/middle-earth-shadow-of-mordor-game-of-the-year-edition"
+  },
+  {
+   "name": "Middle-earth: Shadow of War Definitive Edition",
+   "date": "2026-09-30",
+   "platforms": [
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/middle-earth-shadow-of-war-definitive-edition"
+  },
+  {
+   "name": "Songs of Glimmerwick",
+   "date": "2026-09-30",
+   "platforms": [
     "PC"
    ],
    "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/dont-fret"
+   "gi": "https://gameinformer.com/product/songs-of-glimmerwick"
   },
   {
    "name": "Dynasty Warriors 3 Complete Edition Remastered",
@@ -6520,6 +6696,49 @@
    "gi": "https://gameinformer.com/product/end-of-abyss"
   },
   {
+   "name": "Ghost of Y\u014dtei Complete Edition",
+   "date": "2026-10-01",
+   "platforms": [
+    "PS5"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/ghost-of-yotei-complete-edition"
+  },
+  {
+   "name": "Heartworm",
+   "date": "2026-10-01",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "Switch 2",
+    "PS4",
+    "Xbox One",
+    "Switch"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/heartworm"
+  },
+  {
+   "name": "Lunchbreak Tactics",
+   "date": "2026-10-01",
+   "platforms": [
+    "Android"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/lunchbreak-tactics"
+  },
+  {
+   "name": "MXGP 26",
+   "date": "2026-10-01",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/mxgp-26"
+  },
+  {
    "name": "Octopath Traveler",
    "date": "2026-10-01",
    "platforms": [
@@ -6538,28 +6757,25 @@
    "gi": "https://gameinformer.com/product/octopath-traveler-ii"
   },
   {
-   "name": "Rayman Legends Retold",
+   "name": "RetroSpace",
    "date": "2026-10-01",
    "platforms": [
     "PS5",
     "Xbox Series",
-    "Switch 2",
     "PC"
    ],
    "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/rayman-legends-retold"
+   "gi": "https://gameinformer.com/product/retrospace"
   },
   {
-   "name": "Rayman Origins: Enhanced Edition",
+   "name": "Winter Burrow",
    "date": "2026-10-01",
    "platforms": [
-    "PS5",
-    "Xbox Series",
-    "Switch 2",
-    "PC"
+    "iOS",
+    "Android"
    ],
    "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/rayman-origins-enhanced-edition"
+   "gi": "https://gameinformer.com/product/winter-burrow"
   },
   {
    "name": "Ace Combat 8: Wings of Theve",
@@ -6580,6 +6796,15 @@
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/aion-2"
+  },
+  {
+   "name": "Deep Rock Galactic: Survivor",
+   "date": "2026-10-05",
+   "platforms": [
+    "PS5"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/deep-rock-galactic-survivor"
   },
   {
    "name": "Disney Epic Mickey: Rebrushed",
@@ -6612,16 +6837,14 @@
    "gi": "https://gameinformer.com/product/star-wars-galactic-racer"
   },
   {
-   "name": "Calx",
-   "date": "2026-10-08",
+   "name": "Deep Rock Galactic: Survivor",
+   "date": "2026-10-07",
    "platforms": [
-    "PS5",
-    "Xbox Series",
-    "Switch",
-    "PC"
+    "Switch 2",
+    "Switch"
    ],
    "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/calx"
+   "gi": "https://gameinformer.com/product/deep-rock-galactic-survivor"
   },
   {
    "name": "Clive Barker's Hellraiser: Revival",
@@ -6714,6 +6937,28 @@
    "gi": "https://gameinformer.com/product/kingdom-hearts-iii-re-mind-0"
   },
   {
+   "name": "Mafia III: Definitive Edition",
+   "date": "2026-10-08",
+   "platforms": [
+    "PS5",
+    "Xbox Series"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/mafia-iii-definitive-edition"
+  },
+  {
+   "name": "Neon Abyss 2",
+   "date": "2026-10-08",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "Switch",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/neon-abyss-2"
+  },
+  {
    "name": "Once Upon A Katamari",
    "date": "2026-10-08",
    "platforms": [
@@ -6746,6 +6991,15 @@
    "gi": "https://gameinformer.com/product/silver-pines"
   },
   {
+   "name": "The Crew Motorfest",
+   "date": "2026-10-08",
+   "platforms": [
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/the-crew-motorfest"
+  },
+  {
    "name": "Dragon's Dogma 2: Dark Arisen",
    "date": "2026-10-09",
    "platforms": [
@@ -6767,6 +7021,83 @@
    "gi": "https://gameinformer.com/product/the-relic-first-guardian"
   },
   {
+   "name": "Yes, Your Grace: Snowfall",
+   "date": "2026-10-09",
+   "platforms": [
+    "iOS",
+    "Android"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/yes-your-grace-snowfall"
+  },
+  {
+   "name": "Alpha Nomos",
+   "date": "2026-10-12",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/alpha-nomos"
+  },
+  {
+   "name": "Colorbound",
+   "date": "2026-10-12",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "Switch 2",
+    "PS4",
+    "Xbox One",
+    "Switch",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/colorbound"
+  },
+  {
+   "name": "Little Kitty, Big City",
+   "date": "2026-10-12",
+   "platforms": [
+    "iOS",
+    "Android"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/little-kitty-big-city"
+  },
+  {
+   "name": "Vampire Crawlers",
+   "date": "2026-10-12",
+   "platforms": [
+    "iOS",
+    "Android"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/vampire-crawlers"
+  },
+  {
+   "name": "Deep Dish Dungeon",
+   "date": "2026-10-13",
+   "platforms": [
+    "Xbox Series",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/deep-dish-dungeon"
+  },
+  {
+   "name": "Just Dance: Decades of Hits",
+   "date": "2026-10-13",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "Switch"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/just-dance-decades-of-hits"
+  },
+  {
    "name": "Planet Zoo 2",
    "date": "2026-10-13",
    "platforms": [
@@ -6776,6 +7107,34 @@
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/planet-zoo-2"
+  },
+  {
+   "name": "Sifu",
+   "date": "2026-10-13",
+   "platforms": [
+    "iOS",
+    "Android"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/sifu"
+  },
+  {
+   "name": "SpongeBob SquarePants: Titans of the Tide",
+   "date": "2026-10-13",
+   "platforms": [
+    "Switch"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/spongebob-squarepants-titans-of-the-tide"
+  },
+  {
+   "name": "Total War: Shogun 2 \u2013 Complete Edition",
+   "date": "2026-10-13",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/total-war-shogun-2-complete-edition"
   },
   {
    "name": "Valor Mortis",
@@ -6796,6 +7155,15 @@
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/over-the-hill"
+  },
+  {
+   "name": "Thank You Bus Driver",
+   "date": "2026-10-14",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/thank-you-bus-driver"
   },
   {
    "name": "The Witch's Bakery",
@@ -6820,6 +7188,21 @@
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/warhammer-40000-boltgun-2"
+  },
+  {
+   "name": "Bluey\u2019s Happy Snaps",
+   "date": "2026-10-15",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "Switch 2",
+    "PS4",
+    "Xbox One",
+    "Switch",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/blueys-happy-snaps"
   },
   {
    "name": "Castlevania: Belmont's Curse",
@@ -6851,6 +7234,24 @@
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/frosthaven"
+  },
+  {
+   "name": "House Flipper 2",
+   "date": "2026-10-15",
+   "platforms": [
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/house-flipper-2"
+  },
+  {
+   "name": "It Takes Two",
+   "date": "2026-10-15",
+   "platforms": [
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/it-takes-two"
   },
   {
    "name": "Ratatan",
@@ -6924,31 +7325,111 @@
    "gi": "https://gameinformer.com/product/toy-story-retro-roundup"
   },
   {
-   "name": "Sound System",
+   "name": "Lego Harry Potter Collection",
+   "date": "2026-10-16",
+   "platforms": [
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/lego-harry-potter-collection"
+  },
+  {
+   "name": "Penguin Colony",
    "date": "2026-10-16",
    "platforms": [
     "PC"
    ],
    "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/sound-system"
+   "gi": "https://gameinformer.com/product/penguin-colony"
+  },
+  {
+   "name": "Resident Evil 2",
+   "date": "2026-10-16",
+   "platforms": [
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/resident-evil-2"
+  },
+  {
+   "name": "Resident Evil 3",
+   "date": "2026-10-16",
+   "platforms": [
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/resident-evil-3"
+  },
+  {
+   "name": "Resident Evil 4 Gold Edition",
+   "date": "2026-10-16",
+   "platforms": [
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/resident-evil-4-gold-edition"
   },
   {
    "name": "Tenebris Somnia",
    "date": "2026-10-16",
    "platforms": [
+    "PS5",
+    "Xbox Series",
+    "Switch",
     "PC"
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/tenebris-somnia"
   },
   {
-   "name": "Blue Ridge Hunting",
+   "name": "DuneCrawl",
+   "date": "2026-10-19",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "Android"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/dunecrawl"
+  },
+  {
+   "name": "Frostpunk",
+   "date": "2026-10-19",
+   "platforms": [
+    "Switch 2",
+    "Switch"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/frostpunk"
+  },
+  {
+   "name": "Arctic Eggs",
    "date": "2026-10-20",
    "platforms": [
+    "Xbox Series"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/arctic-eggs"
+  },
+  {
+   "name": "I Am Your Beast",
+   "date": "2026-10-20",
+   "platforms": [
+    "Switch 2",
+    "Switch"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/i-am-your-beast"
+  },
+  {
+   "name": "Mycopunk",
+   "date": "2026-10-20",
+   "platforms": [
+    "PS5",
     "PC"
    ],
-   "earlyAccess": true,
-   "gi": "https://gameinformer.com/product/blue-ridge-hunting-early-access"
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/mycopunk"
   },
   {
    "name": "Star Trek: Outposts Unknown",
@@ -6958,6 +7439,17 @@
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/star-trek-outposts-unknown"
+  },
+  {
+   "name": "We Were Here Tomorrow",
+   "date": "2026-10-20",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/we-were-here-tomorrow"
   },
   {
    "name": "Stupid Never Dies",
@@ -6991,6 +7483,15 @@
    "gi": "https://gameinformer.com/product/cotton-reboot-high-tension"
   },
   {
+   "name": "Cult of the Lamb",
+   "date": "2026-10-22",
+   "platforms": [
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/cult-of-the-lamb"
+  },
+  {
    "name": "Demons' Night Fever",
    "date": "2026-10-22",
    "platforms": [
@@ -7000,6 +7501,15 @@
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/demons-night-fever"
+  },
+  {
+   "name": "Fatal Fury: City of the Wolves",
+   "date": "2026-10-22",
+   "platforms": [
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/fatal-fury-city-of-the-wolves"
   },
   {
    "name": "Final Fantasy Resonance",
@@ -7015,6 +7525,15 @@
    "gi": "https://gameinformer.com/product/final-fantasy-resonance"
   },
   {
+   "name": "Hitman: Absolution",
+   "date": "2026-10-22",
+   "platforms": [
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/hitman-absolution"
+  },
+  {
    "name": "Nintendo Switch Sports Resort",
    "date": "2026-10-22",
    "platforms": [
@@ -7022,6 +7541,26 @@
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/nintendo-switch-sports-resort"
+  },
+  {
+   "name": "Peak",
+   "date": "2026-10-22",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/peak"
+  },
+  {
+   "name": "Shadow of the Tomb Raider: Definitive Edition",
+   "date": "2026-10-22",
+   "platforms": [
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/shadow-of-the-tomb-raider-definitive-edition"
   },
   {
    "name": "Call of Duty: Modern Warfare 4",
@@ -7049,6 +7588,93 @@
    "gi": "https://gameinformer.com/product/one-piece-grand-gourmet"
   },
   {
+   "name": "Tape to Tape",
+   "date": "2026-10-23",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "Switch 2",
+    "Switch",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/tape-to-tape"
+  },
+  {
+   "name": "Warrior Cats: Clans of the Forest",
+   "date": "2026-10-23",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "Switch 2",
+    "Switch",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/warrior-cats-clans-of-the-forest"
+  },
+  {
+   "name": "Blue Ridge Hunting",
+   "date": "2026-10-26",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": true,
+   "gi": "https://gameinformer.com/product/blue-ridge-hunting-early-access"
+  },
+  {
+   "name": "Fangtopia",
+   "date": "2026-10-26",
+   "platforms": [
+    "PS5",
+    "Switch 2",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/fangtopia"
+  },
+  {
+   "name": "Hunter's Moon",
+   "date": "2026-10-26",
+   "platforms": [
+    "PS5"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/hunters-moon"
+  },
+  {
+   "name": "REKA",
+   "date": "2026-10-26",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/reka"
+  },
+  {
+   "name": "Scramble Knights Online",
+   "date": "2026-10-26",
+   "platforms": [
+    "Xbox Series",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/scramble-knights-online"
+  },
+  {
+   "name": "Dog Man: Bark in Action",
+   "date": "2026-10-27",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "PS4",
+    "Switch",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/dog-man-bark-in-action"
+  },
+  {
    "name": "Minecraft",
    "date": "2026-10-27",
    "platforms": [
@@ -7063,11 +7689,19 @@
    "platforms": [
     "PS5",
     "Xbox Series",
-    "Switch 2",
     "PC"
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/remothered-red-nuns-legacy"
+  },
+  {
+   "name": "The Outlast Trials",
+   "date": "2026-10-27",
+   "platforms": [
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/the-outlast-trials"
   },
   {
    "name": "Village in the Shade",
@@ -7081,17 +7715,17 @@
    "gi": "https://gameinformer.com/product/village-in-the-shade"
   },
   {
-   "name": "Usual June",
-   "date": "2026-10-28",
+   "name": "Virtue and a Sledgehammer",
+   "date": "2026-10-27",
    "platforms": [
     "PC"
    ],
    "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/usual-june"
+   "gi": "https://gameinformer.com/product/virtue-and-a-sledgehammer"
   },
   {
    "name": "Anomalith",
-   "date": "2026-10-29",
+   "date": "2026-10-28",
    "platforms": [
     "PS5",
     "Switch 2",
@@ -7101,6 +7735,110 @@
    "gi": "https://gameinformer.com/product/anomalith"
   },
   {
+   "name": "Bao Bao's Cozy Cleaning Service",
+   "date": "2026-10-28",
+   "platforms": [
+    "Switch",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/bao-baos-cozy-cleaning-service"
+  },
+  {
+   "name": "Broke Wizards",
+   "date": "2026-10-28",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/broke-wizards"
+  },
+  {
+   "name": "Culdcept Begins",
+   "date": "2026-10-28",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/culdcept-begins"
+  },
+  {
+   "name": "Frog Sqwad",
+   "date": "2026-10-28",
+   "platforms": [
+    "PS5",
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/frog-sqwad"
+  },
+  {
+   "name": "Mixtape",
+   "date": "2026-10-28",
+   "platforms": [
+    "Mac"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/mixtape"
+  },
+  {
+   "name": "Primal Planet",
+   "date": "2026-10-28",
+   "platforms": [
+    "PS5",
+    "Xbox Series"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/primal-planet"
+  },
+  {
+   "name": "Sulfur",
+   "date": "2026-10-28",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "Switch 2",
+    "PS4",
+    "Xbox One",
+    "Switch",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/sulfur"
+  },
+  {
+   "name": "Wild Blue Skies",
+   "date": "2026-10-28",
+   "platforms": [
+    "Switch"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/wild-blue-skies"
+  },
+  {
+   "name": "Atmosfar",
+   "date": "2026-10-29",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": true,
+   "gi": "https://gameinformer.com/product/atmosfar-early-access"
+  },
+  {
+   "name": "Croc 2 Kingdom of the Gobbos",
+   "date": "2026-10-29",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "PS4",
+    "Xbox One",
+    "Switch",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/croc-2-kingdom-of-the-gobbos"
+  },
+  {
    "name": "Danchi Days",
    "date": "2026-10-29",
    "platforms": [
@@ -7108,6 +7846,15 @@
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/danchi-days"
+  },
+  {
+   "name": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2",
+   "date": "2026-10-29",
+   "platforms": [
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/demon-slayer-kimetsu-no-yaiba-the-hinokami-chronicles-2"
   },
   {
    "name": "Hello Kitty Party Land",
@@ -7133,6 +7880,68 @@
    "gi": "https://gameinformer.com/product/joe-mac-retro-collection"
   },
   {
+   "name": "Metro 2033 Redux",
+   "date": "2026-10-29",
+   "platforms": [
+    "PS5",
+    "Xbox Series"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/metro-2033-redux"
+  },
+  {
+   "name": "Metro Redux",
+   "date": "2026-10-29",
+   "platforms": [
+    "PS5",
+    "Xbox Series"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/metro-redux"
+  },
+  {
+   "name": "Metro: Last Light Redux",
+   "date": "2026-10-29",
+   "platforms": [
+    "PS5",
+    "Xbox Series"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/metro-last-light-redux"
+  },
+  {
+   "name": "Monster Hunter Outlanders",
+   "date": "2026-10-29",
+   "platforms": [
+    "iOS",
+    "Android"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/monster-hunter-outlanders"
+  },
+  {
+   "name": "Mouthwashing",
+   "date": "2026-10-29",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "PS4",
+    "Xbox One",
+    "Switch"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/mouthwashing"
+  },
+  {
+   "name": "No Man's Sky",
+   "date": "2026-10-29",
+   "platforms": [
+    "iOS"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/no-mans-sky"
+  },
+  {
    "name": "Phantom Blade Zero",
    "date": "2026-10-29",
    "platforms": [
@@ -7143,17 +7952,81 @@
    "gi": "https://gameinformer.com/product/phantom-blade-zero"
   },
   {
+   "name": "Saints Row: The Third Remastered",
+   "date": "2026-10-29",
+   "platforms": [
+    "iOS",
+    "Android"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/saints-row-the-third-remastered"
+  },
+  {
+   "name": "Sword of the Sea",
+   "date": "2026-10-29",
+   "platforms": [
+    "Xbox Series",
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/sword-of-the-sea"
+  },
+  {
    "name": "The Wolf Among Us Remastered",
    "date": "2026-10-29",
    "platforms": [
     "PS5",
     "Xbox Series",
-    "Switch 2",
-    "Switch",
     "PC"
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/the-wolf-among-us-remastered"
+  },
+  {
+   "name": "Titanium Court",
+   "date": "2026-10-29",
+   "platforms": [
+    "PS5",
+    "Switch 2",
+    "Switch",
+    "iOS",
+    "Android"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/titanium-court"
+  },
+  {
+   "name": "Tom the Postgirl",
+   "date": "2026-10-29",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/tom-the-postgirl"
+  },
+  {
+   "name": "Look Outside",
+   "date": "2026-10-30",
+   "platforms": [
+    "PS5",
+    "Switch 2",
+    "PS4",
+    "Switch"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/look-outside"
+  },
+  {
+   "name": "Queen's Domain",
+   "date": "2026-10-30",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "Switch 2",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/queens-domain"
   },
   {
    "name": "Gravhounds",
@@ -7166,6 +8039,26 @@
    "gi": "https://gameinformer.com/product/gravhounds-early-access"
   },
   {
+   "name": "MyDear.exe",
+   "date": "2026-11-02",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/mydearexe"
+  },
+  {
+   "name": "ArcheAge Chronicles",
+   "date": "2026-11-03",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "PC"
+   ],
+   "earlyAccess": true,
+   "gi": "https://gameinformer.com/product/archeage-chronicles-early-access"
+  },
+  {
    "name": "Godzilla: Destroy All Monsters Melee Remastered",
    "date": "2026-11-03",
    "platforms": [
@@ -7176,6 +8069,15 @@
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/godzilla-destroy-all-monsters-melee-remastered"
+  },
+  {
+   "name": "Kick",
+   "date": "2026-11-03",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/kick"
   },
   {
    "name": "Let's Sing 2027",
@@ -7198,6 +8100,101 @@
    "gi": "https://gameinformer.com/product/lets-sing-abba"
   },
   {
+   "name": "Loftia",
+   "date": "2026-11-03",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/loftia"
+  },
+  {
+   "name": "Solo Leveling: Arise Overdrive",
+   "date": "2026-11-03",
+   "platforms": [
+    "PS5",
+    "Xbox Series"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/solo-leveling-arise-overdrive"
+  },
+  {
+   "name": "The Slormancer",
+   "date": "2026-11-03",
+   "platforms": [
+    "PS5"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/the-slormancer"
+  },
+  {
+   "name": "Zero Parades: For Dead Spies",
+   "date": "2026-11-03",
+   "platforms": [
+    "Xbox Series"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/zero-parades-for-dead-spies"
+  },
+  {
+   "name": "Abashed",
+   "date": "2026-11-04",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/abashed"
+  },
+  {
+   "name": "Lightyear Frontier",
+   "date": "2026-11-04",
+   "platforms": [
+    "Xbox Series",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/lightyear-frontier"
+  },
+  {
+   "name": "Theos: Cities of Myth",
+   "date": "2026-11-04",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/theos-cities-of-myth"
+  },
+  {
+   "name": "Void/Breaker",
+   "date": "2026-11-04",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/voidbreaker"
+  },
+  {
+   "name": "World of Warcraft: Forever",
+   "date": "2026-11-04",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/world-of-warcraft-forever"
+  },
+  {
+   "name": "Chivalware",
+   "date": "2026-11-05",
+   "platforms": [
+    "Switch 2",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/chivalware"
+  },
+  {
    "name": "Crymelight",
    "date": "2026-11-05",
    "platforms": [
@@ -7209,6 +8206,83 @@
    "gi": "https://gameinformer.com/product/crymelight"
   },
   {
+   "name": "Escape Academy 2: Back to School",
+   "date": "2026-11-05",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/escape-academy-2-back-to-school"
+  },
+  {
+   "name": "Faraway",
+   "date": "2026-11-05",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/faraway"
+  },
+  {
+   "name": "Marvel's Guardians of the Galaxy: Encore Edition",
+   "date": "2026-11-05",
+   "platforms": [
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/marvels-guardians-of-the-galaxy-encore-edition"
+  },
+  {
+   "name": "Payday: Aces High",
+   "date": "2026-11-05",
+   "platforms": [
+    "Quest",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/payday-aces-high"
+  },
+  {
+   "name": "Stellar Blade Complete Edition",
+   "date": "2026-11-05",
+   "platforms": [
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/stellar-blade-complete-edition"
+  },
+  {
+   "name": "The Legend of Zelda: Ocarina of Time (2026)",
+   "date": "2026-11-05",
+   "platforms": [
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/the-legend-of-zelda-ocarina-of-time-2026"
+  },
+  {
+   "name": "The Slormancer",
+   "date": "2026-11-05",
+   "platforms": [
+    "Switch"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/the-slormancer"
+  },
+  {
+   "name": "Where The Seeds Fall",
+   "date": "2026-11-05",
+   "platforms": [
+    "PS5",
+    "Switch 2",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/where-the-seeds-fall"
+  },
+  {
    "name": "Wielders of the Essence",
    "date": "2026-11-05",
    "platforms": [
@@ -7216,6 +8290,237 @@
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/wielders-of-the-essence"
+  },
+  {
+   "name": "A Little to the Left",
+   "date": "2026-11-09",
+   "platforms": [
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/a-little-to-the-left"
+  },
+  {
+   "name": "Dreadmoor",
+   "date": "2026-11-09",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": true,
+   "gi": "https://gameinformer.com/product/dreadmoor-early-access"
+  },
+  {
+   "name": "Funeral for the Sun",
+   "date": "2026-11-09",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/funeral-for-the-sun"
+  },
+  {
+   "name": "Hozy",
+   "date": "2026-11-09",
+   "platforms": [
+    "PS5",
+    "Xbox Series"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/hozy"
+  },
+  {
+   "name": "Ashes of the Singularity II",
+   "date": "2026-11-10",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/ashes-of-the-singularity-ii"
+  },
+  {
+   "name": "Football Manager 27",
+   "date": "2026-11-10",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "PC",
+    "iOS",
+    "Android"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/football-manager-27"
+  },
+  {
+   "name": "Hard West 2",
+   "date": "2026-11-10",
+   "platforms": [
+    "PS5",
+    "Xbox Series"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/hard-west-2"
+  },
+  {
+   "name": "Hillthorn",
+   "date": "2026-11-10",
+   "platforms": [
+    "Switch",
+    "PC",
+    "Android"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/hillthorn"
+  },
+  {
+   "name": "Just Dance: Decades of Hits",
+   "date": "2026-11-10",
+   "platforms": [
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/just-dance-decades-of-hits"
+  },
+  {
+   "name": "Nocturnal 2",
+   "date": "2026-11-10",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/nocturnal-2"
+  },
+  {
+   "name": "Raccoin",
+   "date": "2026-11-10",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/raccoin"
+  },
+  {
+   "name": "Shrek 2 Remastered",
+   "date": "2026-11-10",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "Switch 2",
+    "Switch",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/shrek-2-remastered"
+  },
+  {
+   "name": "Stormforge",
+   "date": "2026-11-10",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": true,
+   "gi": "https://gameinformer.com/product/stormforge-early-access"
+  },
+  {
+   "name": "Super Monkey Ball Triple Pack",
+   "date": "2026-11-10",
+   "platforms": [
+    "Switch"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/super-monkey-ball-triple-pack"
+  },
+  {
+   "name": "Tanuki: Pon's Summer",
+   "date": "2026-11-10",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "Switch 2",
+    "PS4",
+    "Xbox One",
+    "Switch",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/tanuki-pons-summer"
+  },
+  {
+   "name": "Thronefall",
+   "date": "2026-11-10",
+   "platforms": [
+    "PS5",
+    "Xbox Series"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/thronefall"
+  },
+  {
+   "name": "Vampire: The Masquerade \u2013 Oaths and Ashes",
+   "date": "2026-11-10",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/vampire-the-masquerade-oaths-and-ashes"
+  },
+  {
+   "name": "Warhammer Survivors",
+   "date": "2026-11-10",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "Switch 2",
+    "Switch",
+    "PC",
+    "iOS",
+    "Android"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/warhammer-survivors"
+  },
+  {
+   "name": "Castlebound",
+   "date": "2026-11-11",
+   "platforms": [
+    "Switch 2",
+    "Switch",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/castlebound"
+  },
+  {
+   "name": "Hope in the City",
+   "date": "2026-11-11",
+   "platforms": [
+    "Xbox Series",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/hope-in-the-city"
+  },
+  {
+   "name": "Prinny Party: Going Overboard!",
+   "date": "2026-11-11",
+   "platforms": [
+    "PS5",
+    "Switch 2",
+    "Switch",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/prinny-party-going-overboard"
+  },
+  {
+   "name": "Springs, Eternal",
+   "date": "2026-11-11",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/springs-eternal"
   },
   {
    "name": "Barbie Rewind",
@@ -7228,6 +8533,46 @@
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/barbie-rewind"
+  },
+  {
+   "name": "Fakin' It XL",
+   "date": "2026-11-12",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "PS4",
+    "Xbox One",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/fakin-it-xl"
+  },
+  {
+   "name": "Handmancers",
+   "date": "2026-11-12",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/handmancers"
+  },
+  {
+   "name": "Harold Halibut",
+   "date": "2026-11-12",
+   "platforms": [
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/harold-halibut"
+  },
+  {
+   "name": "Herdling",
+   "date": "2026-11-12",
+   "platforms": [
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/herdling"
   },
   {
    "name": "Metaphor: ReFantazio",
@@ -7250,13 +8595,73 @@
    "gi": "https://gameinformer.com/product/moomin-midsummer-madness"
   },
   {
-   "name": "Shadow of the Road",
+   "name": "Pikmin 4 - Nintendo Switch 2 Edition + Dandori Academy",
    "date": "2026-11-12",
    "platforms": [
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/pikmin-4-nintendo-switch-2-edition-dandori-academy"
+  },
+  {
+   "name": "Sonic Pico Park",
+   "date": "2026-11-12",
+   "platforms": [
+    "Switch 2",
+    "Switch",
     "PC"
    ],
    "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/shadow-of-the-road"
+   "gi": "https://gameinformer.com/product/sonic-pico-park"
+  },
+  {
+   "name": "Derelikt",
+   "date": "2026-11-13",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/derelikt"
+  },
+  {
+   "name": "God of War Sons of Sparta",
+   "date": "2026-11-16",
+   "platforms": [
+    "PS4"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/god-of-war-sons-of-sparta"
+  },
+  {
+   "name": "Littlelands",
+   "date": "2026-11-16",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": true,
+   "gi": "https://gameinformer.com/product/littlelands-early-access"
+  },
+  {
+   "name": "Sound System",
+   "date": "2026-11-16",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": true,
+   "gi": "https://gameinformer.com/product/sound-system-early-access"
+  },
+  {
+   "name": "Spirit Crossing",
+   "date": "2026-11-16",
+   "platforms": [
+    "Switch 2",
+    "Switch",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/spirit-crossing"
   },
   {
    "name": "Trees Hate You",
@@ -7266,6 +8671,42 @@
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/trees-hate-you"
+  },
+  {
+   "name": "Australia Did It: End-of-the-World Railway Defense Business",
+   "date": "2026-11-17",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/australia-did-it-end-of-the-world-railway-defense-business"
+  },
+  {
+   "name": "Milki Delivery",
+   "date": "2026-11-17",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/milki-delivery"
+  },
+  {
+   "name": "Moonlight Peaks",
+   "date": "2026-11-17",
+   "platforms": [
+    "PS5"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/moonlight-peaks"
+  },
+  {
+   "name": "Flame, Forest & Flood",
+   "date": "2026-11-19",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/flame-forest-flood"
   },
   {
    "name": "Grand Theft Auto VI",
@@ -7287,6 +8728,34 @@
    "gi": "https://gameinformer.com/product/volvys-adventure-reslimed"
   },
   {
+   "name": "Warhammer 40,000: Boltgun 2",
+   "date": "2026-11-19",
+   "platforms": [
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/warhammer-40000-boltgun-2"
+  },
+  {
+   "name": "Everything is Crab",
+   "date": "2026-11-24",
+   "platforms": [
+    "iOS",
+    "Android"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/everything-is-crab"
+  },
+  {
+   "name": "Food Devils",
+   "date": "2026-11-24",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/food-devils"
+  },
+  {
    "name": "Gothic 3 Classic",
    "date": "2026-11-24",
    "platforms": [
@@ -7295,6 +8764,147 @@
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/gothic-3-classic"
+  },
+  {
+   "name": "Grime II",
+   "date": "2026-11-26",
+   "platforms": [
+    "Switch 2",
+    "Switch"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/grime-ii"
+  },
+  {
+   "name": "Arkheron",
+   "date": "2026-11-27",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "PC"
+   ],
+   "earlyAccess": true,
+   "gi": "https://gameinformer.com/product/arkheron-early-access"
+  },
+  {
+   "name": "The Wolf Among Us Remastered",
+   "date": "2026-11-29",
+   "platforms": [
+    "Switch"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/the-wolf-among-us-remastered"
+  },
+  {
+   "name": "Book Nook",
+   "date": "2026-12-01",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/book-nook"
+  },
+  {
+   "name": "Catharsis: The Last of Atelier",
+   "date": "2026-12-01",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/catharsis-the-last-of-atelier"
+  },
+  {
+   "name": "Hela: of Mice & Magic",
+   "date": "2026-12-01",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "Switch 2",
+    "Xbox One",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/hela-of-mice-magic"
+  },
+  {
+   "name": "The Eternal Castle Remastered",
+   "date": "2026-12-01",
+   "platforms": [
+    "Xbox Series",
+    "Xbox One"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/the-eternal-castle-remastered"
+  },
+  {
+   "name": "Apple Crumble",
+   "date": "2026-12-02",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/apple-crumble"
+  },
+  {
+   "name": "My Hero Ultra Rumble",
+   "date": "2026-12-02",
+   "platforms": [
+    "iOS",
+    "Android"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/my-hero-ultra-rumble"
+  },
+  {
+   "name": "RoboCop: Rogue City \u2013 Unfinished Business",
+   "date": "2026-12-02",
+   "platforms": [
+    "Mac"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/robocop-rogue-city-unfinished-business"
+  },
+  {
+   "name": "The Ascent Ultimate Edition",
+   "date": "2026-12-02",
+   "platforms": [
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/the-ascent-ultimate-edition"
+  },
+  {
+   "name": "The Falconeer: Revolution Remaster",
+   "date": "2026-12-02",
+   "platforms": [
+    "PS5",
+    "Xbox Series"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/the-falconeer-revolution-remaster"
+  },
+  {
+   "name": "Aeterna Lucis",
+   "date": "2026-12-03",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "PS4",
+    "Xbox One",
+    "Switch",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/aeterna-lucis"
+  },
+  {
+   "name": "Cut the Rope Remastered",
+   "date": "2026-12-03",
+   "platforms": [
+    "Android"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/cut-the-rope-remastered"
   },
   {
    "name": "Dragon Quest Monsters: The Withered World",
@@ -7308,6 +8918,130 @@
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/dragon-quest-monsters-the-withered-world"
+  },
+  {
+   "name": "Dumpster Gang",
+   "date": "2026-12-03",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/dumpster-gang"
+  },
+  {
+   "name": "Edge of Memories",
+   "date": "2026-12-03",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/edge-of-memories"
+  },
+  {
+   "name": "Eriksholm: The Stolen Dream",
+   "date": "2026-12-03",
+   "platforms": [
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/eriksholm-the-stolen-dream"
+  },
+  {
+   "name": "Hope Timbre",
+   "date": "2026-12-03",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/hope-timbre"
+  },
+  {
+   "name": "Hunger",
+   "date": "2026-12-03",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": true,
+   "gi": "https://gameinformer.com/product/hunger-early-access"
+  },
+  {
+   "name": "Plants vs. Zombies: Replanted",
+   "date": "2026-12-03",
+   "platforms": [
+    "iOS"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/plants-vs-zombies-replanted"
+  },
+  {
+   "name": "Rayman Legends Retold",
+   "date": "2026-12-03",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "Switch 2",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/rayman-legends-retold"
+  },
+  {
+   "name": "Rayman Origins: Enhanced Edition",
+   "date": "2026-12-03",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "Switch 2",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/rayman-origins-enhanced-edition"
+  },
+  {
+   "name": "Remothered: Red Nun's Legacy",
+   "date": "2026-12-03",
+   "platforms": [
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/remothered-red-nuns-legacy"
+  },
+  {
+   "name": "The Journey Home",
+   "date": "2026-12-03",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/the-journey-home"
+  },
+  {
+   "name": "Thief: The Dark Project Remastered",
+   "date": "2026-12-03",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "Switch 2",
+    "PS4",
+    "Xbox One",
+    "Switch",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/thief-the-dark-project-remastered"
+  },
+  {
+   "name": "Waltz and Jam",
+   "date": "2026-12-03",
+   "platforms": [
+    "PS5",
+    "Switch 2",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/waltz-and-jam"
   },
   {
    "name": "Warhammer 40,000: Dawn of War IV",
@@ -7328,6 +9062,181 @@
    "gi": "https://gameinformer.com/product/xenoblade-chronicles-3"
   },
   {
+   "name": "A Game About Digging A Hole Together",
+   "date": "2026-12-04",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "Switch 2",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/a-game-about-digging-a-hole-together"
+  },
+  {
+   "name": "Monster Hunter Wilds",
+   "date": "2026-12-04",
+   "platforms": [
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/monster-hunter-wilds"
+  },
+  {
+   "name": "Petit Planet",
+   "date": "2026-12-04",
+   "platforms": [
+    "PC",
+    "iOS",
+    "Android"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/petit-planet"
+  },
+  {
+   "name": "Coral Island",
+   "date": "2026-12-07",
+   "platforms": [
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/coral-island"
+  },
+  {
+   "name": "Trollheim: Gnomes",
+   "date": "2026-12-07",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": true,
+   "gi": "https://gameinformer.com/product/trollheim-gnomes-early-access"
+  },
+  {
+   "name": "Ancestors: The Humankind Odyssey",
+   "date": "2026-12-08",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/ancestors-the-humankind-odyssey"
+  },
+  {
+   "name": "Don't Fret",
+   "date": "2026-12-08",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/dont-fret"
+  },
+  {
+   "name": "Drunken Goddess Reflux",
+   "date": "2026-12-08",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/drunken-goddess-reflux"
+  },
+  {
+   "name": "Edenfall: Legacy of the First Wardens",
+   "date": "2026-12-08",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/edenfall-legacy-of-the-first-wardens"
+  },
+  {
+   "name": "Gothic II Complete Classic",
+   "date": "2026-12-08",
+   "platforms": [
+    "iOS"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/gothic-ii-complete-classic"
+  },
+  {
+   "name": "Guns of Eschaton",
+   "date": "2026-12-08",
+   "platforms": [
+    "PS5",
+    "Xbox Series",
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/guns-of-eschaton"
+  },
+  {
+   "name": "Palia",
+   "date": "2026-12-08",
+   "platforms": [
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/palia"
+  },
+  {
+   "name": "Replaced",
+   "date": "2026-12-08",
+   "platforms": [
+    "Android"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/replaced"
+  },
+  {
+   "name": "Dispatch",
+   "date": "2026-12-09",
+   "platforms": [
+    "iOS",
+    "Android"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/dispatch"
+  },
+  {
+   "name": "Quest Quest",
+   "date": "2026-12-09",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/quest-quest"
+  },
+  {
+   "name": "Riders Republic",
+   "date": "2026-12-09",
+   "platforms": [
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/riders-republic"
+  },
+  {
+   "name": "Winter Whiskers",
+   "date": "2026-12-09",
+   "platforms": [
+    "PC"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/winter-whiskers"
+  },
+  {
+   "name": "Arctic Eggs",
+   "date": "2026-12-10",
+   "platforms": [
+    "PS5",
+    "Switch"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/arctic-eggs"
+  },
+  {
    "name": "Attack on Titan 3",
    "date": "2026-12-10",
    "platforms": [
@@ -7338,6 +9247,45 @@
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/attack-on-titan-3"
+  },
+  {
+   "name": "Picross S Climax",
+   "date": "2026-12-10",
+   "platforms": [
+    "Switch 2",
+    "Switch"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/picross-s-climax"
+  },
+  {
+   "name": "Professor Layton and the New World of Steam",
+   "date": "2026-12-10",
+   "platforms": [
+    "Switch 2",
+    "Switch"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/professor-layton-and-the-new-world-of-steam"
+  },
+  {
+   "name": "Ravenswatch",
+   "date": "2026-12-10",
+   "platforms": [
+    "Switch 2"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/ravenswatch"
+  },
+  {
+   "name": "Shard Squad",
+   "date": "2026-12-10",
+   "platforms": [
+    "iOS",
+    "Android"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/shard-squad"
   },
   {
    "name": "Stage Tour",
@@ -7361,68 +9309,50 @@
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/path-of-exile-2"
-  }
- ],
- "tba": [
+  },
   {
-   "name": "007 First Light",
-   "date": null,
+   "name": "Lumines Arise",
+   "date": "2026-12-14",
    "platforms": [
+    "Quest"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/lumines-arise"
+  },
+  {
+   "name": "Silver Palace",
+   "date": "2026-12-14",
+   "platforms": [
+    "PS5",
+    "PC",
+    "iOS",
+    "Android"
+   ],
+   "earlyAccess": false,
+   "gi": "https://gameinformer.com/product/silver-palace"
+  },
+  {
+   "name": "Stardust: Wish of Witch",
+   "date": "2026-12-14",
+   "platforms": [
+    "PS5",
     "Switch 2"
    ],
    "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/007-first-light"
+   "gi": "https://gameinformer.com/product/stardust-wish-of-witch"
   },
   {
-   "name": "Abashed",
-   "date": null,
+   "name": "Sandcastle",
+   "date": "2026-12-15",
    "platforms": [
-    "PC"
+    "PC",
+    "Mac"
    ],
    "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/abashed"
-  },
-  {
-   "name": "Acts of Blood",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/acts-of-blood"
-  },
-  {
-   "name": "Aeterna Lucis",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Xbox Series",
-    "PS4",
-    "Xbox One",
-    "Switch",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/aeterna-lucis"
-  },
-  {
-   "name": "Alien: Rogue Incursion",
-   "date": null,
-   "platforms": [
-    "PS4"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/alien-rogue-incursion"
-  },
-  {
-   "name": "Alpha Nomos",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/alpha-nomos"
-  },
+   "gi": "https://gameinformer.com/product/sandcastle"
+  }
+ ],
+ "tba": [
   {
    "name": "Anima: Gate of Memories I & II Remaster",
    "date": null,
@@ -7433,768 +9363,41 @@
    "gi": "https://gameinformer.com/product/anima-gate-of-memories-i-ii-remaster"
   },
   {
-   "name": "Apple Crumble",
+   "name": "Children's Garden",
    "date": null,
    "platforms": [
     "PC"
    ],
    "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/apple-crumble"
+   "gi": "https://gameinformer.com/product/childrens-garden"
   },
   {
-   "name": "Arcane Eats",
+   "name": "Company of Heroes 3",
    "date": null,
    "platforms": [
-    "PC"
+    "Mac"
    ],
    "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/arcane-eats"
+   "gi": "https://gameinformer.com/product/company-of-heroes-3"
   },
   {
-   "name": "ArcheAge Chronicles",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Xbox Series",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/archeage-chronicles"
-  },
-  {
-   "name": "Arizona Sunshine",
-   "date": null,
-   "platforms": [
-    "Xbox Series",
-    "Switch 2"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/arizona-sunshine"
-  },
-  {
-   "name": "Arkheron",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/arkheron"
-  },
-  {
-   "name": "Ascenders: Beyond the Peak",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": true,
-   "gi": "https://gameinformer.com/product/ascenders-beyond-the-peak-early-access"
-  },
-  {
-   "name": "Ashes of the Singularity II",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/ashes-of-the-singularity-ii"
-  },
-  {
-   "name": "Astromine",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/astromine"
-  },
-  {
-   "name": "At Fate's End",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Xbox Series",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/at-fates-end"
-  },
-  {
-   "name": "Atmosfar",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": true,
-   "gi": "https://gameinformer.com/product/atmosfar-early-access"
-  },
-  {
-   "name": "Australia Did It",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/australia-did-it"
-  },
-  {
-   "name": "Avatar Legends: The Fighting Game",
-   "date": null,
-   "platforms": [
-    "Switch 2"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/avatar-legends-the-fighting-game"
-  },
-  {
-   "name": "Awaysis",
-   "date": null,
-   "platforms": [
-    "Xbox Series",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/awaysis"
-  },
-  {
-   "name": "BPM Bitcrushed",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Xbox Series",
-    "Switch",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/bpm-bitcrushed"
-  },
-  {
-   "name": "Battle Vision Network",
-   "date": null,
-   "platforms": [
-    "PC",
-    "iOS",
-    "Android"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/battle-vision-network"
-  },
-  {
-   "name": "Being and Becoming",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/being-and-becoming"
-  },
-  {
-   "name": "Blighted",
+   "name": "DuneCrawl",
    "date": null,
    "platforms": [
     "Switch 2",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/blighted"
-  },
-  {
-   "name": "Bloodstained: The Scarlet Engagement",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Xbox Series",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/bloodstained-the-scarlet-engagement"
-  },
-  {
-   "name": "Bluey\u2019s Happy Snaps",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Xbox Series",
-    "Switch 2",
-    "PS4",
-    "Xbox One",
-    "Switch",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/blueys-happy-snaps"
-  },
-  {
-   "name": "Book Nook",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/book-nook"
-  },
-  {
-   "name": "BrokenLore: Ascend",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Xbox Series",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/brokenlore-ascend"
-  },
-  {
-   "name": "Building Relationships",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Xbox Series",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/building-relationships"
-  },
-  {
-   "name": "Burn-9",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/burn-9"
-  },
-  {
-   "name": "Calame",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/calame"
-  },
-  {
-   "name": "Chaos Agents",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/chaos-agents"
-  },
-  {
-   "name": "Chivalware",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/chivalware"
-  },
-  {
-   "name": "Chronicles: Medieval",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": true,
-   "gi": "https://gameinformer.com/product/chronicles-medieval-early-access"
-  },
-  {
-   "name": "Chronoscript: The Endless End",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/chronoscript-the-endless-end"
-  },
-  {
-   "name": "City of Dolorosa",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/city-of-dolorosa"
-  },
-  {
-   "name": "Colorbound",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Xbox Series",
-    "Switch 2",
-    "PS4",
-    "Xbox One",
-    "Switch",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/colorbound"
-  },
-  {
-   "name": "Company of Heroes \u2013 Definitive Edition",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/company-of-heroes-definitive-edition"
-  },
-  {
-   "name": "Corpse Party II: Darkness Distortion",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "PS4",
-    "Switch",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/corpse-party-ii-darkness-distortion"
-  },
-  {
-   "name": "Curse of the Crimson Stag",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Xbox Series",
-    "Switch",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/curse-of-the-crimson-stag"
-  },
-  {
-   "name": "Decapolice",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "PS4",
     "Switch"
    ],
    "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/decapolice"
+   "gi": "https://gameinformer.com/product/dunecrawl"
   },
   {
-   "name": "Decrepit",
+   "name": "Hozy",
    "date": null,
    "platforms": [
-    "PC"
+    "Switch"
    ],
    "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/decrepit"
-  },
-  {
-   "name": "Deep Dish Dungeon",
-   "date": null,
-   "platforms": [
-    "Xbox Series",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/deep-dish-dungeon"
-  },
-  {
-   "name": "Demon Bluff",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/demon-bluff"
-  },
-  {
-   "name": "Dinolords",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": true,
-   "gi": "https://gameinformer.com/product/dinolords-early-access"
-  },
-  {
-   "name": "Dog Man: Bark in Action",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Xbox Series",
-    "PS4",
-    "Switch",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/dog-man-bark-in-action"
-  },
-  {
-   "name": "Don't Kill Them All",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/dont-kill-them-all"
-  },
-  {
-   "name": "Dreadmoor",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/dreadmoor"
-  },
-  {
-   "name": "EA Sports FC 27",
-   "date": null,
-   "platforms": [],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/ea-sports-fc-27"
-  },
-  {
-   "name": "EVE Vanguard",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/eve-vanguard"
-  },
-  {
-   "name": "Edge of Memories",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Xbox Series",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/edge-of-memories"
-  },
-  {
-   "name": "Ember and Blade",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/ember-and-blade"
-  },
-  {
-   "name": "Enter the Gungeon 2",
-   "date": null,
-   "platforms": [
-    "Switch 2",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/enter-the-gungeon-2"
-  },
-  {
-   "name": "Escape Academy 2: Back to School",
-   "date": null,
-   "platforms": [
-    "Xbox Series",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/escape-academy-2-back-to-school"
-  },
-  {
-   "name": "Fading Echo",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Xbox Series"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/fading-echo"
-  },
-  {
-   "name": "Fantasy Life i: The Girl Who Steals Time",
-   "date": null,
-   "platforms": [
-    "iOS",
-    "Android"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/fantasy-life-i-the-girl-who-steals-time"
-  },
-  {
-   "name": "Forza Horizon 6",
-   "date": null,
-   "platforms": [
-    "PS5"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/forza-horizon-6"
-  },
-  {
-   "name": "Frostrail",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/frostrail"
-  },
-  {
-   "name": "Glaciered",
-   "date": null,
-   "platforms": [
-    "Switch 2",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/glaciered"
-  },
-  {
-   "name": "Gnaw",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Xbox Series",
-    "Switch",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/gnaw"
-  },
-  {
-   "name": "Gods, Death & Reapers",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/gods-death-reapers"
-  },
-  {
-   "name": "Golf With Your Friends 2",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Xbox Series",
-    "Switch 2",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/golf-with-your-friends-2"
-  },
-  {
-   "name": "Grave Seasons",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Xbox Series",
-    "Switch",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/grave-seasons"
-  },
-  {
-   "name": "Gungrave G.O.R.E. Blood Heat",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Xbox Series",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/gungrave-gore-blood-heat"
-  },
-  {
-   "name": "Guns of Eschaton",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Xbox Series",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/guns-of-eschaton"
-  },
-  {
-   "name": "Hela: of Mice & Magic",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Xbox Series",
-    "Switch 2",
-    "Xbox One",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/hela-of-mice-magic"
-  },
-  {
-   "name": "Hitman: Absolution",
-   "date": null,
-   "platforms": [
-    "Switch 2"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/hitman-absolution"
-  },
-  {
-   "name": "Hoa 2",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Xbox Series",
-    "Switch 2",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/hoa-2"
-  },
-  {
-   "name": "Human Fall Flat 2",
-   "date": null,
-   "platforms": [
-    "Switch 2",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/human-fall-flat-2"
-  },
-  {
-   "name": "Ikuma \u2013 The Frozen Compass",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Xbox Series",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/ikuma-the-frozen-compass"
-  },
-  {
-   "name": "Infinitesimals",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Xbox Series",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/infinitesimals"
-  },
-  {
-   "name": "Inkblood",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/inkblood"
-  },
-  {
-   "name": "Into The Fire",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": true,
-   "gi": "https://gameinformer.com/product/into-the-fire-early-access"
-  },
-  {
-   "name": "JuJutsu Kaisen Rumble: Survivaton",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Xbox Series",
-    "Switch 2",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/jujutsu-kaisen-rumble-survivaton"
-  },
-  {
-   "name": "Kena: Scars of Kosmora",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/kena-scars-of-kosmora"
-  },
-  {
-   "name": "Kick",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/kick"
-  },
-  {
-   "name": "Kyoto Xanadu",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Switch 2",
-    "Switch",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/kyoto-xanadu"
-  },
-  {
-   "name": "Lelu",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/lelu"
-  },
-  {
-   "name": "Limit Zero Breakers",
-   "date": null,
-   "platforms": [
-    "PC",
-    "iOS",
-    "Android"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/limit-zero-breakers"
-  },
-  {
-   "name": "Little Kitty, Big City",
-   "date": null,
-   "platforms": [
-    "iOS",
-    "Android"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/little-kitty-big-city"
-  },
-  {
-   "name": "Lost Hellden",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Xbox Series",
-    "PS4",
-    "Xbox One",
-    "Switch",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/lost-hellden"
-  },
-  {
-   "name": "Lucid",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/lucid"
+   "gi": "https://gameinformer.com/product/hozy"
   },
   {
    "name": "LumenTale: Memories of Trey",
@@ -8207,131 +9410,13 @@
    "gi": "https://gameinformer.com/product/lumentale-memories-of-trey"
   },
   {
-   "name": "MXGP 26",
+   "name": "Monster Train 2",
    "date": null,
    "platforms": [
-    "PS5",
-    "Xbox Series",
-    "PC"
+    "iOS"
    ],
    "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/mxgp-26"
-  },
-  {
-   "name": "Midnight Horde",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/midnight-horde"
-  },
-  {
-   "name": "Mira and the Legend of the Djinns",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/mira-and-the-legend-of-the-djinns"
-  },
-  {
-   "name": "Mirria",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/mirria"
-  },
-  {
-   "name": "Mixtape",
-   "date": null,
-   "platforms": [
-    "Mac"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/mixtape"
-  },
-  {
-   "name": "Neath",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/neath"
-  },
-  {
-   "name": "Neon Abyss 2",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Xbox Series",
-    "Switch",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/neon-abyss-2"
-  },
-  {
-   "name": "Neverway",
-   "date": null,
-   "platforms": [
-    "Switch",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/neverway"
-  },
-  {
-   "name": "Nightscape",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Xbox Series",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/nightscape"
-  },
-  {
-   "name": "No Rest for the Wicked",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/no-rest-for-the-wicked"
-  },
-  {
-   "name": "No Straight Roads 2",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/no-straight-roads-2"
-  },
-  {
-   "name": "Nocturnal 2",
-   "date": null,
-   "platforms": [
-    "Switch",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/nocturnal-2"
-  },
-  {
-   "name": "Of Peaks and Tides",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/of-peaks-and-tides"
+   "gi": "https://gameinformer.com/product/monster-train-2"
   },
   {
    "name": "Off The Grid",
@@ -8345,175 +9430,6 @@
    "gi": "https://gameinformer.com/product/off-the-grid"
   },
   {
-   "name": "Payday: Aces High",
-   "date": null,
-   "platforms": [
-    "Quest",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/payday-aces-high"
-  },
-  {
-   "name": "Penguin Colony",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/penguin-colony"
-  },
-  {
-   "name": "Petal Runner",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/petal-runner"
-  },
-  {
-   "name": "Petit Planet",
-   "date": null,
-   "platforms": [
-    "PC",
-    "iOS",
-    "Android"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/petit-planet"
-  },
-  {
-   "name": "Polyaris",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/polyaris"
-  },
-  {
-   "name": "Prinny Party: Going Overboard!",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Switch 2",
-    "Switch",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/prinny-party-going-overboard"
-  },
-  {
-   "name": "Professor Layton and the New World of Steam",
-   "date": null,
-   "platforms": [
-    "Switch 2",
-    "Switch"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/professor-layton-and-the-new-world-of-steam"
-  },
-  {
-   "name": "Project Evilbane",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/project-evilbane"
-  },
-  {
-   "name": "Project M",
-   "date": null,
-   "platforms": [
-    "Switch 2",
-    "Switch"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/project-m"
-  },
-  {
-   "name": "Project Zeta",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": true,
-   "gi": "https://gameinformer.com/product/project-zeta-early-access"
-  },
-  {
-   "name": "Quest Master",
-   "date": null,
-   "platforms": [
-    "Switch",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/quest-master"
-  },
-  {
-   "name": "Raccoin",
-   "date": null,
-   "platforms": [
-    "Xbox Series"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/raccoin"
-  },
-  {
-   "name": "Ravenswatch",
-   "date": null,
-   "platforms": [
-    "Switch 2"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/ravenswatch"
-  },
-  {
-   "name": "Recur",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/recur"
-  },
-  {
-   "name": "Rising Heat",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/rising-heat"
-  },
-  {
-   "name": "Rockbeasts",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Xbox Series",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/rockbeasts"
-  },
-  {
-   "name": "SacriFire",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Xbox Series",
-    "PS4",
-    "Xbox One",
-    "Switch",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/sacrifire"
-  },
-  {
    "name": "School Days Remastered",
    "date": null,
    "platforms": [
@@ -8521,253 +9437,6 @@
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/school-days-remastered"
-  },
-  {
-   "name": "Scramble Knights Online",
-   "date": null,
-   "platforms": [
-    "Xbox Series",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/scramble-knights-online"
-  },
-  {
-   "name": "Shenmue III Enhanced",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Xbox Series",
-    "Switch 2",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/shenmue-iii-enhanced"
-  },
-  {
-   "name": "Slain 2: The Beast Within",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Xbox Series",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/slain-2-the-beast-within"
-  },
-  {
-   "name": "Snap & Grab",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Xbox Series"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/snap-grab"
-  },
-  {
-   "name": "Solo Leveling: Arise Overdrive",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Xbox Series"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/solo-leveling-arise-overdrive"
-  },
-  {
-   "name": "Solo Leveling: Karma",
-   "date": null,
-   "platforms": [
-    "PC",
-    "iOS",
-    "Android"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/solo-leveling-karma"
-  },
-  {
-   "name": "Sonic Pico Park",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/sonic-pico-park"
-  },
-  {
-   "name": "Sparkball",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/sparkball"
-  },
-  {
-   "name": "Springs, Eternal",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/springs-eternal"
-  },
-  {
-   "name": "Squadron 42",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/squadron-42"
-  },
-  {
-   "name": "Starfinder: Afterlight",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": true,
-   "gi": "https://gameinformer.com/product/starfinder-afterlight-early-access"
-  },
-  {
-   "name": "Stellar Blade",
-   "date": null,
-   "platforms": [
-    "Switch 2"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/stellar-blade"
-  },
-  {
-   "name": "Stronghold 4",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": true,
-   "gi": "https://gameinformer.com/product/stronghold-4-early-access"
-  },
-  {
-   "name": "Tanuki: Pon's Summer",
-   "date": null,
-   "platforms": [
-    "Xbox Series",
-    "Xbox One",
-    "Switch",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/tanuki-pons-summer"
-  },
-  {
-   "name": "The Dungeon Experience",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/the-dungeon-experience"
-  },
-  {
-   "name": "The Duskbloods",
-   "date": null,
-   "platforms": [
-    "Switch 2"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/the-duskbloods"
-  },
-  {
-   "name": "The Eternal Life of Goldman",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Xbox Series",
-    "Switch",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/the-eternal-life-of-goldman"
-  },
-  {
-   "name": "The Guild - Europa 1410",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": true,
-   "gi": "https://gameinformer.com/product/the-guild-europa-1410-early-access"
-  },
-  {
-   "name": "The Heirloom",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Xbox Series",
-    "PS4",
-    "Xbox One",
-    "Switch",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/the-heirloom"
-  },
-  {
-   "name": "The Legend of California",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": true,
-   "gi": "https://gameinformer.com/product/the-legend-of-california-early-access"
-  },
-  {
-   "name": "The Legend of Zelda: Ocarina of Time (2026)",
-   "date": null,
-   "platforms": [
-    "Switch 2"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/the-legend-of-zelda-ocarina-of-time-2026"
-  },
-  {
-   "name": "Theos: Cities of Myth",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/theos-cities-of-myth"
-  },
-  {
-   "name": "There Are No Ghosts at the Grand",
-   "date": null,
-   "platforms": [
-    "Xbox Series",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/there-are-no-ghosts-at-the-grand"
-  },
-  {
-   "name": "Time Takers",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/time-takers"
-  },
-  {
-   "name": "Tom the Postgirl",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/tom-the-postgirl"
   },
   {
    "name": "Toxic Crusaders",
@@ -8782,179 +9451,6 @@
    ],
    "earlyAccess": false,
    "gi": "https://gameinformer.com/product/toxic-crusaders"
-  },
-  {
-   "name": "Tropico 7",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Xbox Series",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/tropico-7"
-  },
-  {
-   "name": "UN:Me",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Switch 2",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/unme"
-  },
-  {
-   "name": "Vampire Crawlers",
-   "date": null,
-   "platforms": [
-    "iOS",
-    "Android"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/vampire-crawlers"
-  },
-  {
-   "name": "Vampire: The Masquerade \u2013 Oaths and Ashes",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/vampire-the-masquerade-oaths-and-ashes"
-  },
-  {
-   "name": "Vaunted",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/vaunted"
-  },
-  {
-   "name": "Vexlands",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/vexlands"
-  },
-  {
-   "name": "Virtue and a Sledgehammer",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/virtue-and-a-sledgehammer"
-  },
-  {
-   "name": "Warhammer 40,000: Space Marine 2",
-   "date": null,
-   "platforms": [
-    "Switch 2"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/warhammer-40000-space-marine-2"
-  },
-  {
-   "name": "Warhammer Survivors",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Xbox Series",
-    "Switch 2",
-    "Switch",
-    "PC",
-    "iOS",
-    "Android"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/warhammer-survivors"
-  },
-  {
-   "name": "We Were Here Tomorrow",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Xbox Series",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/we-were-here-tomorrow"
-  },
-  {
-   "name": "Wild Blue Skies",
-   "date": null,
-   "platforms": [
-    "Switch"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/wild-blue-skies"
-  },
-  {
-   "name": "Windblown",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/windblown"
-  },
-  {
-   "name": "Winter Burrow",
-   "date": null,
-   "platforms": [
-    "iOS",
-    "Android"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/winter-burrow"
-  },
-  {
-   "name": "Witchbrook",
-   "date": null,
-   "platforms": [
-    "Xbox Series",
-    "Switch 2",
-    "Xbox One",
-    "Switch",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/witchbrook"
-  },
-  {
-   "name": "Witchfire",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/witchfire"
-  },
-  {
-   "name": "Wolfhound",
-   "date": null,
-   "platforms": [
-    "PS5",
-    "Switch",
-    "PC"
-   ],
-   "earlyAccess": false,
-   "gi": "https://gameinformer.com/product/wolfhound"
-  },
-  {
-   "name": "Wyldheart",
-   "date": null,
-   "platforms": [
-    "PC"
-   ],
-   "earlyAccess": true,
-   "gi": "https://gameinformer.com/product/wyldheart-early-access"
   }
  ]
 }
