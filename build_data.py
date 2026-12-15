@@ -6,10 +6,13 @@ Sources
   RAWG API (optional) .... live popularity ranking, needs RAWG_API_KEY
   OpenCritic (optional) .. review scores for released titles, needs
                            OPENCRITIC_API_KEY (RapidAPI); see opencritic.py
+  Wikipedia API .......... cover art for games with no Steam page (keyless);
+                           see wiki_art.py
 
   python build_data.py               # rebuild from cached sources
   python build_data.py --refresh     # re-download Game Informer + Steam first
   python build_data.py --opencritic  # also check OpenCritic for new reviews
+  python build_data.py --art         # also look up missing covers on Wikipedia
 """
 import json, os, re, sys, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -17,6 +20,7 @@ from difflib import SequenceMatcher
 import hype
 import opencritic
 import schedule
+import wiki_art
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 P = lambda *a: os.path.join(HERE, *a)
@@ -159,6 +163,12 @@ def main():
     else:
         print("no RAWG_API_KEY set - using curated/heuristic ranking")
 
+    # Games Steam can't illustrate (console exclusives, unlisted PC titles)
+    # get their cover from Wikipedia's infobox.
+    if refresh or "--art" in sys.argv:
+        wiki_art.fetch([g for g in games if not g.get("steam")])
+    covers = wiki_art.covers()
+
     out = []
     for g in games:
         st = g.get("steam") or {}
@@ -172,6 +182,9 @@ def main():
             rec["img"] = det["img"]
         elif st.get("img"):
             rec["img"] = st["img"]
+        elif not st and covers.get(g["name"]):
+            c = covers[g["name"]]
+            rec["cv"], rec["cvp"] = c["img"], c["page"]
         if det.get("gen"):
             rec["gen"] = det["gen"]
         if det.get("desc"):
@@ -219,6 +232,7 @@ def main():
     print(f"  steam links: {sum(1 for r in out if 'img' in r)} with art, "
           f"{sum(1 for r in out if 'gen' in r)} with genres, "
           f"{sum(1 for r in out if 'desc' in r)} with blurbs")
+    print(f"  wikipedia covers: {sum(1 for r in out if 'cv' in r)}")
     print("\ntop 15 by score:")
     for r in sorted(out, key=lambda r: -r["s"])[:15]:
         print(f"   {r['s']:5.1f}  {r['d'] or 'TBA ':10}  {r['n'][:44]}")

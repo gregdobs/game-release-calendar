@@ -75,6 +75,26 @@ the run with progress saved. Without a key, put scores in
 `opencritic_manual.json` (format in `opencritic.py`). Scores feed the ranking,
 the **OpenCritic score** filter and the detail card.
 
+### Cover art for games without a Steam page
+
+Console exclusives (God of War Laufey, Mario Kart World…) have no Steam art, so
+`wiki_art.py` takes the cover from the game's English Wikipedia infobox — public
+API, no key. It matches the exact title first, then searches; an article only
+counts if it has an `{{Infobox video game}}` whose release years fit (so a 2026
+remake never gets the 1998 box). Results cache in `wiki_art.json`; misses are
+retried every 14 days, since upcoming games get articles late.
+
+```bash
+python wiki_art.py        # or: python build_data.py --art
+python build_data.py
+```
+
+Wikipedia throttles anonymous clients, so the script paces itself at one
+request every 3 seconds; a first full pass over ~460 titles takes 20–30 minutes,
+later runs only check new or missed titles. Covers are mostly fair-use images
+hotlinked from `upload.wikimedia.org`; the detail card credits and links the
+article. They're shown uncropped on a blurred copy, since box art is portrait.
+
 ### Switching to live RAWG data
 
 Click **Ranking** in the toolbar. No Python, no rebuild.
